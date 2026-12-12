@@ -1,255 +1,298 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <!-- Global site tag (gtag.js) - Google Analytics -->
+        <script async src="https://www.googletagmanager.com/gtag/js?id=UA-73911955-1"></script>
+        <script>
+            window.dataLayer = window.dataLayer || [];
 
-<head>
-	<meta charset="utf-8">
-	<meta http-equiv="X-UA-Compatible" content="IE=edge">
-	<meta name="viewport" content="width=device-width, initial-scale=1">
-	<meta name="description" content="Portfolio website designed to showcase past and present Web Design and Web Development work. Seattle Washington based Web Designer and Web Developer with up-to-date knowledge of current trends.">
-	<meta name="keywords" content="web design, web designer, web development, web developer, seattle, washington, portfolio, designer, developer, front end, front-end, desiner, dev, web dev, web desiner, acodd, pbk, puget sound, phi beta kappa, drglassworks, d & r glass works, puget sound association of phi beta kappa, code, coding, information architecture, info arch, ux, user experience, ui, user interface, illustrator, photoshop, indesign, search engine optimization, usable, usability, html, css, javascript, jquery, storyboarding, php, bootstrap, wordpress, resume">
-	<meta name="author" content="Chris Lockwood">
+            function gtag() {
+                dataLayer.push(arguments);
+            }
+            gtag("js", new Date());
 
-	<title>Web Design and Web Development portfolio of Seattle, Washington based Web Designer and Web Developer Chris Lockwood.</title>
+            gtag("config", "UA-73911955-1");
+        </script>
+        <meta charset="utf-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+        <meta
+            name="description"
+            content="Chris Lockwood's porfolio showcases the User Experience Design, User Interface Design and Front End Development work at Microsoft, in addition to other freelance projects." />
+        <meta name="author" content="Chris Lockwood" />
+        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
 
-	<!-- Bootstrap Core CSS -->
-	<link rel="stylesheet" href="css/bootstrap.min.css" type="text/css">
+        <!--  Favicon  -->
+        <link rel="apple-touch-icon" sizes="60x60" href="apple-touch-icon-60x60.png" />
+        <link rel="apple-touch-icon" sizes="76x76" href="apple-touch-icon-76x76.png" />
+        <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
+        <link rel="apple-touch-icon" sizes="114x114" href="images/photos/apple-icon-114x114.png" />
+        <link rel="apple-touch-icon" sizes="144x144" href="images/photos/apple-icon-144x144.png" />
+        <link rel="apple-touch-icon" sizes="152x152" href="apple-touch-icon-152x152.png" />
+        <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon-180x180.png" />
+        <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png" />
+        <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png" />
+        <link rel="manifest" href="site.webmanifest" />
+        <link rel="manifest" href="manifest.json" />
+        <link rel="icon" href="favicon.ico" />
+        <link rel="shortcut icon" href="favicon.ico" />
 
-	<!-- Custom Fonts -->
-	<link href='http://fonts.googleapis.com/css?family=Open+Sans:300italic,400italic,600italic,700italic,800italic,400,300,600,700,800' rel='stylesheet' type='text/css'>
-	<link href='http://fonts.googleapis.com/css?family=Merriweather:400,300,300italic,400italic,700,700italic,900,900italic' rel='stylesheet' type='text/css'>
-	<link rel="stylesheet" href="font-awesome/css/font-awesome.min.css" type="text/css">
-	<link href='https://fonts.googleapis.com/css?family=Roboto:400,300,100,700,500' rel='stylesheet' type='text/css'>
+        <!-- MDL CSS -->
+        <link rel="stylesheet" href="css/material.css" />
 
-	<!-- Plugin CSS -->
-	<link rel="stylesheet" href="css/animate.min.css" type="text/css">
+        <!-- Google Fonts/Icons -->
+        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
 
-	<!-- Custom CSS -->
-	<link rel="stylesheet" href="css/creative.css" type="text/css">
+        <!-- Custom CSS -->
+        <link href="css/styles.css" rel="stylesheet" />
 
-	<!-- HTML5 Shim and Respond.js IE8 support of HTML5 elements and media queries -->
-	<!-- WARNING: Respond.js doesn't work if you view the page via file:// -->
-	<!--[if lt IE 9]>
-        <script src="https://oss.maxcdn.com/libs/html5shiv/3.7.0/html5shiv.js"></script>
-        <script src="https://oss.maxcdn.com/libs/respond.js/1.4.2/respond.min.js"></script>
-    <![endif]-->
+        <!-- Custom Fonts -->
+        <link
+            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
+            rel="stylesheet" />
+        <link
+            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
+            rel="stylesheet" />
 
-</head>
+        <!-- jQuery -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+        <script src="js/script.js"></script>
+    </head>
 
-<body id="page-top">
-	<nav id="mainNav" class="navbar navbar-default navbar-fixed-top">
-		<div class="container-fluid">
-			<!-- Brand and toggle get grouped for better mobile display -->
-			<div class="navbar-header">
-				<button type="button" class="navbar-toggle collapsed" data-toggle="collapse" data-target="#bs-example-navbar-collapse-1">
-					<span class="sr-only">Toggle navigation</span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-					<span class="icon-bar"></span>
-				</button>
-				<a class="navbar-brand page-scroll" href="#page-top">Chris Lockwood</a>
-			</div>
+    <body id="main-body" onload="loadingFunction()">
+        <div id="loader">
+            <img src="images/loading.gif" alt="Loading GiF" />
+        </div>
 
-			<!-- Collect the nav links, forms, and other content for toggling -->
-			<div class="collapse navbar-collapse" id="bs-example-navbar-collapse-1">
-				<ul class="nav navbar-nav navbar-right">
-					<li>
-						<a class="page-scroll" href="#about">About</a>
-					</li>
-					<li>
-						<a class="page-scroll" href="#skills">Skills</a>
-					</li>
-					<li>
-						<a class="page-scroll" href="#portfolio">Portfolio</a>
-					</li>
-					<li>
-						<a class="page-scroll" href="#resume">Resume</a>
-					</li>
-					<li>
-						<a class="page-scroll" href="#contact">Contact</a>
-					</li>
-				</ul>
-			</div>
-			<!-- /.navbar-collapse -->
-		</div>
-		<!-- /.container-fluid -->
-	</nav>
+        <div id="allContent" class="animate-bottom">
+            <header>
+                <div id="logo">
+                    <a href="index.html">
+                        <img src="images/LogoDark.svg" alt="logo" />
+                    </a>
+                </div>
 
-	<header>
-		<div class="header-content">
-			<div class="header-content-inner">
-				<img src="img/welcome2.svg" alt="welcome">
-			</div>
-		</div>
-	</header>
+                <nav id="nav">
+                    <div id="nav-icon2">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                    <ul>
+                        <li><a class="active" href="index.html">WORK</a></li>
+                        <li><a href="about.html">ABOUT</a></li>
+                        <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
+                    </ul>
+                </nav>
+            </header>
 
-	<section class="bg-primary" id="about">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-8 col-lg-offset-2 text-center">
-					<h2 class="section-heading">So, who am I?</h2>
-					<hr class="light">
-					<p class="text-faded">Hello world. My name is Chris Lockwood. I’m a web designer. I’ve been designing beautiful, usable and professional websites for about 2 years now. As a well-rounded web designer, my focus is on the user. I make informed user-centered interface choices utilizing principles of aesthetics, ergonomics and best practices of User Experience. I like to focus on building understandable information architectures along with my skills in interaction design. My weapons of choice are Illustrator and Photoshop, though I do have a great working knowledge of HTML and CSS.</p>
-					<img src="img/aboutMe.svg" alt="me">
-				</div>
-			</div>
-		</div>
-	</section>
+            <main>
+                <h1 class="container">
+                    <span class="text-highlight">Hi</span>, I'm Chris Lockwood.<br />I'm a Product Designer.
+                </h1>
 
-	<section id="skills">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-12 text-center">
-					<h2 class="section-heading">My Skill set</h2>
-					<hr class="primary">
-				</div>
-			</div>
-		</div>
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-6 col-md-6 text-center">
-					<div class="service-box">
-						<i class="fa fa-4x fa-desktop wow bounceIn text-primary"></i>
-						<h3>Design</h3>
-						<p class="text-muted">Sketch</p>
-						<p class="text-muted">Illustrator</p>
-						<p class="text-muted">Photoshop</p>
-						<p class="text-muted">InDesign</p>
-						<p class="text-muted">Information Architecture</p>
-						<p class="text-muted">Storyboarding</p>
-						<p class="text-muted">Wireframing</p>
-						<p class="text-muted">Prototyping</p>
-					</div>
-				</div>
-				<div class="col-lg-6 col-md-6 text-center">
-					<div class="service-box">
-						<i class="fa fa-4x fa-code wow bounceIn text-primary"></i>
-						<h3>Developement</h3>
-						<p class="text-muted">HTML</p>
-						<p class="text-muted">CSS</p>
-						<p class="text-muted">JavaScript</p>
-						<p class="text-muted">jQuery</p>
-						<p class="text-muted">PHP</p>
-						<p class="text-muted">Java</p>
-						<p class="text-muted">Bootstrap</p>
-						<p class="text-muted">WordPress</p>
-						<p class="text-muted">Search Engine Optimization</p>
-						<p class="text-muted">Git</p>
-						<p class="text-muted">GitHub</p>
-					</div>
-				</div>
+                <div class="project-container container">
+                    <div class="project-header">
+                        <div class="project-text">
+                            <p class="project-type">mobile and web design</p>
+                            <p class="project-title">Facebook: Events</p>
+                            <p class="project-description">OFF-PLATFORM INVITES</p>
+                        </div>
+                        <div class="project-button">
+                            <button
+                                type="button"
+                                onclick="window.location.href = 'https://chrislockwood.me/events.html';">
+                                READ PROCESS
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="images/eventsHero.svg" alt="Bing Project Image" />
+                    </div>
+                </div>
 
-			</div>
-		</div>
-	</section>
-	<section class="no-padding" id="portfolio">
-		<div class="container-fluid">
-			<div class="row no-gutter">
-				<div class="col-lg-4 col-sm-6">
-					<a href="pbk.html" class="portfolio-box">
-						<img src="img/portfolio/pbkMock.jpg" class="img-responsive" alt="">
-						<div class="portfolio-box-caption">
-							<div class="portfolio-box-caption-content">
-								<div class="project-category text-faded">
-									Web Design
-								</div>
-								<div class="project-name">
-									Puget Sound Association of Phi Beta Kappa
-								</div>
-							</div>
-						</div>
-					</a>
-				</div>
-				<div class="col-lg-4 col-sm-6">
-					<a href="bimmerus.html" class="portfolio-box">
-						<img src="img/portfolio/bimmerUS.jpg" class="img-responsive" alt="">
-						<div class="portfolio-box-caption">
-							<div class="portfolio-box-caption-content">
-								<div class="project-category text-faded">
-									Web Design &amp; Web Developement
-								</div>
-								<div class="project-name">
-									BimmerUS
-								</div>
-							</div>
-						</div>
-					</a>
-				</div>
-				<div class="col-lg-4 col-sm-6">
-					<a href="acodd.html" class="portfolio-box">
-						<img src="img/portfolio/aCodd.jpg" class="img-responsive" alt="">
-						<div class="portfolio-box-caption">
-							<div class="portfolio-box-caption-content">
-								<div class="project-category text-faded">
-									Web Design
-								</div>
-								<div class="project-name">
-									A.Codd
-								</div>
-							</div>
-						</div>
-					</a>
-				</div>
-			</div>
-		</div>
-	</section>
+                <div class="project-container container">
+                    <div class="project-header">
+                        <div class="project-text">
+                            <p class="project-type">mobile and web design</p>
+                            <p class="project-title">Facebook: Gaming Tournaments</p>
+                            <p class="project-description">Creating an eSports Bracket Builder</p>
+                        </div>
+                        <div class="project-button">
+                            <button
+                                type="button"
+                                onclick="window.location.href = 'https://chrislockwood.me/gaming.html';">
+                                READ PROCESS
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="images/GamingCover.svg" alt="Bing Project Image" />
+                    </div>
+                </div>
 
-	<aside class="bg-dark" id="resume">
-		<div class="container text-center">
-			<div class="call-to-action">
-				<h2>Check out my resume</h2>
-				<a href="resume.html" class="btn btn-default btn-xl wow tada">View Now!</a>
-			</div>
-		</div>
-	</aside>
+                <div class="project-container container">
+                    <div class="project-header">
+                        <div class="project-text">
+                            <p class="project-type">mobile and web design</p>
+                            <p class="project-title">Microsoft: Bing Maps and Local Content Redesign</p>
+                            <p class="project-description">Creating a more modern UI</p>
+                        </div>
+                        <div class="project-button">
+                            <button
+                                type="button"
+                                onclick="window.location.href = 'https://chrislockwood.me/bing.html';">
+                                READ PROCESS
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="images/BingFront.svg" alt="Bing Project Image" />
+                    </div>
+                </div>
 
-	<section id="contact">
-		<div class="container">
-			<div class="row">
-				<div class="col-lg-8 col-lg-offset-2 text-center">
-					<h2 class="section-heading">Let's Get In Touch!</h2>
-					<hr class="primary">
-					<p>Wanna get to know me? Go ahead and shoot me an email or connect with me on LinkedIn!</p>
-				</div>
-				<div class="col-lg-4 text-center col-lg-offset-4">
-					<a href="mailto:chrislockwood@chrislockwood.me"><i class="social fa fa-envelope-o fa-3x wow bounceIn" data-wow-delay=".1s"></i></a>
-					<a href="https://www.linkedin.com/in/chrislockwood11" target="_blank"><i class="social fa fa-linkedin fa-3x wow bounceIn"></i></a>
-				</div>
-			</div>
-		</div>
-	</section>
+                <div class="project-container container">
+                    <div class="project-header">
+                        <div class="project-text">
+                            <p class="project-type">Mobile and desktop app design</p>
+                            <p class="project-title">T-Mobile: Business Hub Connect</p>
+                            <p class="project-description">
+                                Building a communication platform for Web, iOS and Android.
+                            </p>
+                        </div>
+                        <div class="project-button">
+                            <button type="button" onclick="window.location.href = 'https://chrislockwood.me/tmo.html';">
+                                READ PROCESS
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="images/BusinessHubConnectFront.svg" alt="T-Mobile Project Image" />
+                    </div>
+                </div>
 
-	<!-- jQuery -->
-	<script src="js/jquery.js"></script>
+                <div class="project-container container">
+                    <div class="project-header">
+                        <div class="project-text">
+                            <p class="project-type">web and desktop app design</p>
+                            <p class="project-title">Microsoft Office Add-ins</p>
+                            <p class="project-description">
+                                Filling in the feature gaps within the Microsoft Office suite with the help of 3rd
+                                parties.
+                            </p>
+                        </div>
+                        <div class="project-button">
+                            <button
+                                type="button"
+                                onclick="window.location.href = 'https://chrislockwood.me/add-in.html';">
+                                READ PROCESS
+                            </button>
+                        </div>
+                    </div>
+                    <div class="project-image">
+                        <img src="images/addInFront.svg" alt="Office Add-in Project Image" />
+                    </div>
+                </div>
 
-	<!-- Bootstrap Core JavaScript -->
-	<script src="js/bootstrap.min.js"></script>
+                <!-- Consider Removing
+            <div class="project-container container">
+                <div class="project-header">
+                    <div class="project-text">
+                        <p class="project-type">desktop app design</p>
+                        <p class="project-title">Finance Vertical Explorations</p>
+                        <p class="project-description">Leveraging the O365 services such as SharePoint &amp; Skype via Microsoft Graph.</p>
+                    </div>
+                    <div class="project-button">
+                        <button type="button">READ PROCESS</button>
+                    </div>
+                </div>
+                <div class="project-image">
+                    <img src="images/FinancialVerticalFront.svg" alt="Office Add-in Project Image" />
+                </div>
+            </div>
+-->
 
-	<!-- Plugin JavaScript -->
-	<script src="js/jquery.easing.min.js"></script>
-	<script src="js/jquery.fittext.js"></script>
-	<script src="js/wow.min.js"></script>
-	<script src="js/lightbox.js"></script>
+                <h2 class="container">Graphic Design &amp; Branding</h2>
+                <div class="logo-entry container">
+                    <a href="body.html">
+                        <img class="top" src="images/bblFront.svg" alt="Office Add-in Project Image" />
+                        <img class="bottom" src="images/bblDark.svg" alt="Office Add-in Project Image" />
+                    </a>
+                </div>
 
-	<!-- Custom Theme JavaScript -->
-	<script src="js/creative.js"></script>
+                <section id="dribbble-shots" class="container">
+                    <h2 class="paddingBottom-16">Latest Graphic Work</h2>
+                    <div class="shots-grid">
+                        <a
+                            href="https://cdn.dribbble.com/userupload/35298988/file/original-fd252ae45cfddc0d99ca4817e75b20b1.png?resize=1024x768&vertical=center"
+                            target="_blank"
+                            class="shot">
+                            <img
+                                src="https://cdn.dribbble.com/userupload/35298988/file/original-fd252ae45cfddc0d99ca4817e75b20b1.png?resize=1024x768&vertical=center.png"
+                                alt="Shot title" />
+                        </a>
+                        <a
+                            href="https://cdn.dribbble.com/userupload/32266883/file/original-26fd9666e3aa1064a125e07367577c64.png?resize=1024x683&vertical=center"
+                            target="_blank"
+                            class="shot">
+                            <img
+                                src="https://cdn.dribbble.com/userupload/32266883/file/original-26fd9666e3aa1064a125e07367577c64.png?resize=1024x683&vertical=center.png"
+                                alt="Shot title" />
+                        </a>
+                        <a
+                            href="https://cdn.dribbble.com/userupload/28988514/file/original-8435f2ac874ce4c289457530ba4e95d0.jpg?resize=1024x768&vertical=center"
+                            target="_blank"
+                            class="shot">
+                            <img
+                                src="https://cdn.dribbble.com/userupload/28988514/file/original-8435f2ac874ce4c289457530ba4e95d0.jpg?resize=1024x768&vertical=center.png"
+                                alt="Shot title" />
+                        </a>
+                        <a
+                            href="https://cdn.dribbble.com/userupload/28988508/file/original-fc3ed4f5ac7b8ad1c7751080a24d0a1b.jpg?resize=1024x768&vertical=center"
+                            target="_blank"
+                            class="shot">
+                            <img
+                                src="https://cdn.dribbble.com/userupload/28988508/file/original-fc3ed4f5ac7b8ad1c7751080a24d0a1b.jpg?resize=1024x768&vertical=center.png"
+                                alt="Shot title" />
+                        </a>
+                        <a
+                            href="https://cdn.dribbble.com/userupload/26220427/file/original-5875a72f9d46d1faf34fcd919a01ab45.png?resize=1024x768&vertical=center"
+                            target="_blank"
+                            class="shot">
+                            <img
+                                src="https://cdn.dribbble.com/userupload/26220427/file/original-5875a72f9d46d1faf34fcd919a01ab45.png?resize=1024x768&vertical=center.png"
+                                alt="Shot title" />
+                        </a>
+                        <!-- Repeat <a> block for each shot -->
+                    </div>
+                </section>
+            </main>
 
-	<!-- Google Analytics -->
-	<script>
-		(function (i, s, o, g, r, a, m) {
-			i['GoogleAnalyticsObject'] = r;
-			i[r] = i[r] || function () {
-				(i[r].q = i[r].q || []).push(arguments)
-			}, i[r].l = 1 * new Date();
-			a = s.createElement(o),
-				m = s.getElementsByTagName(o)[0];
-			a.async = 1;
-			a.src = g;
-			m.parentNode.insertBefore(a, m)
-		})(window, document, 'script', '//www.google-analytics.com/analytics.js', 'ga');
-
-		ga('create', 'UA-73911955-1', 'auto');
-		ga('send', 'pageview');
-	</script>
-</body>
-
+            <footer>
+                <div class="footer-header container">
+                    <div class="footer-button">
+                        <button type="button">Email me</button>
+                    </div>
+                    <div class="footer-text">
+                        <p class="footer-title">Let’s connect!</p>
+                        <p class="footer-contact">
+                            <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
+                            &nbsp;&nbsp; · &nbsp;&nbsp;
+                            <a href="https://www.linkedin.com/in/chrislockwoodrealtor/" target="_blank">LinkedIn</a>
+                            &nbsp;&nbsp; · &nbsp;&nbsp;
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                        </p>
+                        <p class="footer-copy">
+                            I designed and coded this website from scratch
+                            <span class="text-highlight">&copy;</span> <span id="year"></span> Chris Lockwood.
+                        </p>
+                    </div>
+                </div>
+            </footer>
+        </div>
+    </body>
 </html>

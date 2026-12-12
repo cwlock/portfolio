@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="40px" height="40px" viewBox="0 0 40 40" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <!-- Generator: Sketch 61 (89581) - https://sketch.com -->
+    <title>Logo</title>
+    <desc>Created with Sketch.</desc>
+    <defs>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-1">
+            <stop stop-color="#919191" offset="0%"></stop>
+            <stop stop-color="#767676" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-2">
+            <stop stop-color="#000000" stop-opacity="0.42" offset="0%"></stop>
+            <stop stop-color="#D8D8D8" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="87.3973673%" y1="50%" x2="0%" y2="50%" id="linearGradient-3">
+            <stop stop-color="#6CD8D4" offset="0%"></stop>
+            <stop stop-color="#3AAFA9" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-4">
+            <stop stop-color="#000000" stop-opacity="0.42" offset="0%"></stop>
+            <stop stop-color="#D8D8D8" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="89.6311251%" x2="50%" y2="19.2252211%" id="linearGradient-5">
+            <stop stop-color="#919191" offset="0%"></stop>
+            <stop stop-color="#767676" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="0%" x2="50%" y2="100%" id="linearGradient-6">
+            <stop stop-color="#000000" stop-opacity="0.42" offset="0%"></stop>
+            <stop stop-color="#D8D8D8" stop-opacity="0" offset="100%"></stop>
+        </linearGradient>
+        <linearGradient x1="50%" y1="50%" x2="0%" y2="50%" id="linearGradient-7">
+            <stop stop-color="#6CD8D4" offset="0%"></stop>
+            <stop stop-color="#3AAFA9" offset="100%"></stop>
+        </linearGradient>
+    </defs>
+    <g id="Selection" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="Home" transform="translate(-56.000000, -19.000000)" fill-rule="nonzero">
+            <g id="Logo" transform="translate(56.000000, 19.000000)">
+                <path d="M32.6666667,0 L39.3333333,0 C39.701523,0 40,0.298476833 40,0.666666667 L40,32 L40,32 L32,40 L32,0.666666667 C32,0.298476833 32.2984768,0 32.6666667,0 Z" id="Rectangle" fill="url(#linearGradient-1)"></path>
+                <path d="M32,30.8181818 C33.7607853,30.7171717 35.0941187,30.6666667 36,30.6666667 C36.9058813,30.6666667 38.2392147,30.6666667 40,30.6666667 L40,32.3333333 L32,32.3333333 L32,30.8181818 Z" id="Rectangle-Copy-5" fill="url(#linearGradient-2)" transform="translate(36.000000, 31.500000) rotate(180.000000) translate(-36.000000, -31.500000) "></path>
+                <path d="M8,40 C7.8161361,38.215575 7.705025,36.8822417 7.66666667,36 C7.62830833,35.1177583 7.62830833,33.895536 7.66666667,32.3333333 L36,32.3333333 L36,32.3333333 C37.3422717,32.3333333 38.675605,32.2222222 40,32 L32,40 L8,40 Z" id="Combined-Shape" fill="url(#linearGradient-3)"></path>
+                <path d="M5.66721015,34.6661233 C6.76068255,34.424722 8.09401588,34.3148676 9.66721015,34.33656 C11.2404048,34.3582526 12.462627,34.3582526 13.333877,34.33656 L13.333877,37.9994566 L5.66721015,37.9994566 L5.66721015,34.6661233 Z" id="Rectangle-Copy-4" fill="url(#linearGradient-4)" transform="translate(9.500544, 36.166667) rotate(-90.000000) translate(-9.500544, -36.166667) "></path>
+                <path d="M-4.79616347e-14,8 L7.66666667,3.83333333 L7.66666667,32 L7.67043663,32 L7.67043663,36 L7.67043663,36 C7.67043663,37.3427923 7.7802911,38.6761257 8,40 L-4.79616347e-14,32 L-4.79616347e-14,8 Z" id="Combined-Shape" fill="url(#linearGradient-5)"></path>
+                <path d="M0,8 C1.73633664,7.77777777 3.06966997,7.66666667 4,7.66666667 C4.93033003,7.66666667 6.15255223,7.66666667 7.66666667,7.66666667 L7.66666667,11.3333333 L0,11.3333333 L0,8 Z" id="Rectangle" fill="url(#linearGradient-6)"></path>
+                <path d="M4,7.66666667 C3.03755718,7.66666667 1.70422384,7.77777777 5.42144107e-12,8 L8,-1.57918123e-12 L23.3333333,-1.57918123e-12 C23.7015232,-1.57918123e-12 24,0.298476833 24,0.666666667 L24,7 C24,7.36818983 23.7015232,7.66666667 23.3333333,7.66666667 L4,7.66666667 L4,7.66666667 Z" id="Combined-Shape" fill="url(#linearGradient-7)"></path>
+            </g>
+        </g>
+    </g>
+</svg>
