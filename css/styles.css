@@ -265,7 +265,8 @@ h6 {
 }
 
 /*Global Buttons*/
-button {
+button,
+.button {
     border: none;
     text-decoration: none;
     font-size: 16px;
@@ -274,7 +275,8 @@ button {
     transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-button:hover {
+button:hover,
+.button:hover {
     background-color: #3aafa9 !important;
     box-shadow: 0 2px 12px rgba(58, 175, 169, 0.4);
     color: #fff !important;
@@ -285,7 +287,18 @@ button:focus {
     outline: none;
 }
 
-button:active {
+/* Links styled as buttons */
+.button {
+    display: inline-block;
+}
+
+.button:focus-visible {
+    outline: 2px solid #3aafa9;
+    outline-offset: 3px;
+}
+
+button:active,
+.button:active {
     transform: scale(0.99);
 }
 
@@ -388,7 +401,7 @@ button:active {
     color: #fff !important;
 }
 
-.project-button button {
+.project-button .button {
     border: 1px solid #d6dbe6;
     border-radius: 100px;
     padding: 12px 32px;
@@ -1356,7 +1369,7 @@ footer {
     float: right;
 }
 
-.footer-button button {
+.footer-button .button {
     background-color: #3aafa9;
     border-radius: 100px;
     padding: 12px 64px;

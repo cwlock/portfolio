@@ -152,10 +152,4 @@ $(document).ready(function () {
 
     //Dynamic Date
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    //Footer Mailto
-
-    $(".footer-button").click(function () {
-        window.open("mailto:chris@chrislockwood.me", "_blank");
-    });
 });
