@@ -1,0 +1,55 @@
+# Uploads the site to DreamHost over SFTP whenever master changes.
+# It can also be run by hand: Actions tab -> "Deploy to DreamHost" -> Run workflow.
+#
+# Needs these repository secrets (Settings -> Secrets and variables -> Actions):
+#   SFTP_HOST      e.g. iad1-shared-b7-01.dreamhost.com (from the DreamHost panel)
+#   SFTP_USER      the site's SFTP username
+#   SFTP_PASSWORD  that user's password
+# Optional repository variable:
+#   DEPLOY_PATH    folder to upload into, relative to the SFTP home (default: chrislockwood.me)
+
+name: Deploy to DreamHost
+
+on:
+  push:
+    branches: [master]
+  workflow_dispatch:
+
+# Never run two uploads at once; a newer push waits for the running one.
+concurrency:
+  group: deploy
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Get the site files
+        uses: actions/checkout@v4
+
+      - name: Install lftp (an SFTP client)
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq lftp
+
+      - name: Upload to DreamHost
+        env:
+          SFTP_HOST: ${{ secrets.SFTP_HOST }}
+          SFTP_USER: ${{ secrets.SFTP_USER }}
+          LFTP_PASSWORD: ${{ secrets.SFTP_PASSWORD }}
+          DEPLOY_PATH: ${{ vars.DEPLOY_PATH || 'chrislockwood.me' }}
+        run: |
+          DEPLOY_PATH="${DEPLOY_PATH:-chrislockwood.me}"
+          if [ ! -f index.html ]; then echo "::error::Not in the site folder (no index.html here); refusing to upload."; exit 1; fi
+          for v in SFTP_HOST SFTP_USER LFTP_PASSWORD; do
+            if [ -z "${!v}" ]; then echo "::error::Missing secret for $v. Add it under Settings -> Secrets and variables -> Actions."; exit 1; fi
+          done
+          # Uploads new and changed files. Files that exist only on the server are left alone.
+          lftp -c "
+            set sftp:auto-confirm yes
+            set net:max-retries 3
+            set net:timeout 30
+            open --env-password -u \"$SFTP_USER\" \"sftp://$SFTP_HOST\"
+            mirror --reverse --verbose --parallel=4 \
+              --exclude-glob .git/ --exclude-glob .github/ --exclude-glob .gitignore --exclude-glob README.md \
+              ./ \"$DEPLOY_PATH\"
+          "
