@@ -1726,9 +1726,15 @@ footer {
         display: block;
     }
 
-    .menu-open {
+    /* While the menu is open, stop the page behind it from scrolling or
+       being tapped (the menu itself stays tappable: see #nav.open).
+       Scrolling is locked on <html>, which is the element that scrolls here
+       because of its overflow-x rule; locking it keeps your place on the page. */
+    html:has(body.menu-open) {
         overflow: hidden;
-        height: 0;
+    }
+
+    .menu-open {
         pointer-events: none;
     }
 
