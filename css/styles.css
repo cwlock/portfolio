@@ -212,6 +212,11 @@ h6 {
     transition: 0.3s;
 }
 
+/* Images: keep proportions when width/height attributes are set */
+img {
+    height: auto;
+}
+
 /*Global Buttons*/
 button,
 .button {
@@ -549,7 +554,7 @@ button:active,
 }
 
 #bing .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/bingHero.png);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/bingHero.webp);
 }
 
 .hero-inner img {
@@ -711,7 +716,7 @@ button:active,
 /************ Events ************/
 
 #events .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/eventsHero.png);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/eventsHero.webp);
 }
 
 .eventImg {
@@ -746,7 +751,7 @@ button:active,
 
 /* Gaming */
 #fbg .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/gamingHero.png);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/gamingHero.webp);
 }
 
 .gaming-users {
@@ -862,7 +867,7 @@ button:active,
 /* T-Mobile */
 
 #tmo .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/tmoHero.png);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/tmoHero.webp);
 }
 
 .tmo-search-intro {
@@ -1240,7 +1245,7 @@ button:active,
 
 /* Add-ins */
 #add-in .hero {
-    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/addInHero.png);
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/addInHero.webp);
 }
 
 .img-900 {
@@ -1478,15 +1483,15 @@ footer {
     }
 
     #tmo .hero {
-        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/tmoHero-800x1200.png);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/tmoHero-800x1200.webp);
     }
 
     #bing .hero {
-        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/bingHero-800x1200.png);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/bingHero-800x1200.webp);
     }
 
     #add-in .hero {
-        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/addinHero-800x1200.png);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/addinHero-800x1200.webp);
     }
 }
 
@@ -1500,7 +1505,7 @@ footer {
     }
 
     #fbg .hero {
-        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/gamingHero.png);
+        background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url(../images/gamingHero.webp);
     }
 
     .gaming-users .user {
