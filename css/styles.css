@@ -309,6 +309,36 @@ button:active,
     left: 32px;
 }
 
+/* Header states
+   js/script.js adds these classes:
+   - header.scrolled   the page is scrolled down
+   - body.menu-open    the mobile menu is open
+   Case-study pages have <body class="dark-hero">: they start with a dark
+   photo, so the header is white-on-dark until you scroll or open the menu. */
+#logo .logo-light {
+    display: none;
+}
+
+.menu-open header {
+    background-color: #fff;
+}
+
+.dark-hero:not(.menu-open) header:not(.scrolled) #logo .logo-dark {
+    display: none;
+}
+
+.dark-hero:not(.menu-open) header:not(.scrolled) #logo .logo-light {
+    display: inline;
+}
+
+.dark-hero:not(.menu-open) header:not(.scrolled) #nav a {
+    color: #fff;
+}
+
+.dark-hero:not(.menu-open) header:not(.scrolled) #nav-icon2 span {
+    background: #fff;
+}
+
 /*Section Specific*/
 /*Index*/
 #activity h5 {
@@ -1696,13 +1726,13 @@ footer {
         display: block;
     }
 
-    .lock-scroll {
+    .menu-open {
         overflow: hidden;
         height: 0;
         pointer-events: none;
     }
 
-    .touch {
+    #nav.open {
         pointer-events: all;
     }
 
