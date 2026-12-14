@@ -1,24 +1,3 @@
-//Loading page
-
-var myVar;
-
-function loadingFunction() {
-    "use strict";
-    myVar = setTimeout(showPage, 2000);
-}
-
-function showPage() {
-    "use strict";
-    // Fade out the loader
-    document.getElementById("loader").classList.add("fade-out");
-
-    // After the loader fades out, show the content
-    setTimeout(function () {
-        document.getElementById("loader").style.display = "none";
-        document.getElementById("allContent").classList.add("visible");
-    }, 600); // match loader fade-out transition duration
-}
-
 $(document).ready(function () {
     "use strict";
     //Header Scroll
@@ -152,10 +131,4 @@ $(document).ready(function () {
 
     //Dynamic Date
     document.getElementById("year").textContent = new Date().getFullYear();
-
-    //Footer Mailto
-
-    $(".footer-button").click(function () {
-        window.open("mailto:chris@chrislockwood.me", "_blank");
-    });
 });

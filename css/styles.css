@@ -39,58 +39,6 @@ html {
     overflow-x: hidden;
 }
 
-/*loading Screen*/
-
-/*#loader {
-    position: fixed;
-    top: 50%;
-    left: 50%;
-    margin-top: -50px;
-    margin-left: -50px;
-}*/
-
-#loader {
-    position: fixed;
-    top: 0;
-    left: 0;
-    height: 100vh;
-    width: 100vw;
-    /*background: white; /* or black, or a gradient */
-    z-index: 9999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-}
-
-#loader img {
-    height: 100px;
-    width: 100px;
-}
-
-/* Initially hide the main content smoothly */
-#allContent {
-    opacity: 0;
-    visibility: hidden;
-    transition: opacity 0.8s ease-in-out;
-}
-
-/* When loading is done, show the content */
-#allContent.visible {
-    opacity: 1;
-    visibility: visible;
-}
-
-/* Optional: smoother loader fade-out */
-#loader {
-    opacity: 1;
-    transition: opacity 0.6s ease-in-out;
-}
-
-#loader.fade-out {
-    opacity: 0;
-    pointer-events: none;
-}
-
 /* Add animation to "page content" */
 .animate-bottom {
     position: relative;
@@ -265,7 +213,8 @@ h6 {
 }
 
 /*Global Buttons*/
-button {
+button,
+.button {
     border: none;
     text-decoration: none;
     font-size: 16px;
@@ -274,7 +223,8 @@ button {
     transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
 }
 
-button:hover {
+button:hover,
+.button:hover {
     background-color: #3aafa9 !important;
     box-shadow: 0 2px 12px rgba(58, 175, 169, 0.4);
     color: #fff !important;
@@ -285,7 +235,18 @@ button:focus {
     outline: none;
 }
 
-button:active {
+/* Links styled as buttons */
+.button {
+    display: inline-block;
+}
+
+.button:focus-visible {
+    outline: 2px solid #3aafa9;
+    outline-offset: 3px;
+}
+
+button:active,
+.button:active {
     transform: scale(0.99);
 }
 
@@ -388,7 +349,7 @@ button:active {
     color: #fff !important;
 }
 
-.project-button button {
+.project-button .button {
     border: 1px solid #d6dbe6;
     border-radius: 100px;
     padding: 12px 32px;
@@ -1356,7 +1317,7 @@ footer {
     float: right;
 }
 
-.footer-button button {
+.footer-button .button {
     background-color: #3aafa9;
     border-radius: 100px;
     padding: 12px 64px;
