@@ -1,15 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>About – Chris Lockwood, Product Designer</title>
+        <meta name="description" content="About Chris Lockwood: a detail-oriented, user-obsessed product designer, and what I&#x27;m reading and learning right now." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/about.html" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="About – Chris Lockwood, Product Designer" />
+        <meta property="og:description" content="About Chris Lockwood: a detail-oriented, user-obsessed product designer, and what I&#x27;m reading and learning right now." />
+        <meta property="og:url" content="https://www.chrislockwood.me/about.html" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/home.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,45 +28,40 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a class="active" href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -66,7 +69,8 @@
                 </nav>
             </header>
 
-            <main>
+            <main id="main">
+                <h1 class="visually-hidden">About Chris Lockwood</h1>
                 <div id="bio" class="container">
                     <div class="bio-image">
                         <img src="images/portriat.webp" width="598" height="518" decoding="async" alt="Image of Chris" />
@@ -91,7 +95,7 @@
 
                 <div id="activity" class="container">
                     <div id="reading" class="myActivity">
-                        <h5>What I'm reading</h5>
+                        <h2 class="h5">What I'm reading</h2>
                         <div class="activityContent">
                             <img src="images/compass.webp" width="166" height="250" decoding="async" alt="Sun is a Compass" />
                             <p class="activityTitle">The Sun is a Compass</p>
@@ -99,7 +103,7 @@
                         </div>
                     </div>
                     <div id="learning" class="myActivity">
-                        <h5>What I'm learning</h5>
+                        <h2 class="h5">What I'm learning</h2>
                         <div class="activityContent">
                             <img src="images/guitar.webp" width="189" height="250" decoding="async" alt="My Guitar - Fender Strat" />
                             <p class="activityTitle">Electric Guitar</p>
@@ -107,7 +111,7 @@
                         </div>
                     </div>
                     <div id="listeningTo" class="myActivity">
-                        <h5>What I'm listening to</h5>
+                        <h2 class="h5">What I'm listening to</h2>
                         <div class="activityContent">
                             <img src="images/binauralBeats.webp" width="250" height="250" decoding="async" alt="Binaural Beats" />
                             <p class="activityTitle">Binaural Beats</p>
@@ -117,11 +121,11 @@
                 </div>
 
                 <div id="quote" class="container">
-                    <h1>
+                    <blockquote class="h1">
                         A smooth sea <br />
                         never made a <br />
                         skilled sailor
-                    </h1>
+                    </blockquote>
                 </div>
             </main>
 
@@ -135,9 +139,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwood11/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch

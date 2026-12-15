@@ -2,7 +2,7 @@
 
 Portfolio site of Chris Lockwood, product designer. Live at https://www.chrislockwood.me.
 
-Hand-coded HTML, CSS and JavaScript (jQuery). Images are WebP. No build step: open `index.html` in a browser,
+Hand-coded HTML, CSS and plain JavaScript (no libraries). Images are WebP. No build step: open `index.html` in a browser,
 or serve the folder locally:
 
 ```sh
@@ -16,7 +16,7 @@ python3 -m http.server 8000
 - `about.html` – about page
 - `events.html`, `gaming.html`, `bing.html`, `tmo.html`, `add-in.html`, `body.html` – case studies
 - `css/styles.css` – all site styles
-- `js/script.js` – loader, header scroll state, mobile nav
+- `js/script.js` – header scroll state and mobile menu (switches CSS classes; the look lives in the "Header states" section of `styles.css`)
 - `images/` – project images, logos, icons
 
 The 2016 Bootstrap version of this portfolio lives in this repository's history.

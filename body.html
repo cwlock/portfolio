@@ -1,15 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>Body by Lockwood: Logo &amp; Branding – Chris Lockwood</title>
+        <meta name="description" content="Logo and brand identity for Body by Lockwood, a home-gym personal training business in Seattle, WA." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/body.html" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="article" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="Body by Lockwood: Logo &amp; Branding – Chris Lockwood" />
+        <meta property="og:description" content="Logo and brand identity for Body by Lockwood, a home-gym personal training business in Seattle, WA." />
+        <meta property="og:url" content="https://www.chrislockwood.me/body.html" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/body.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,48 +28,40 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
-
-        <!-- Font Awesome CDN -->
-        <script src="https://kit.fontawesome.com/52e4418409.js" crossorigin="anonymous"></script>
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body>
+        <a class="skip-link" href="#body">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -79,7 +79,7 @@
                 <section class="container">
                     <div class="bing-title-group paddingTop-100 paddingBottom-100 background-f5 overflow">
                         <div class="caseStudy-left">
-                            <h4 class="project-title">BODY BY LOCKWOOD</h4>
+                            <h1 class="h4 project-title">BODY BY LOCKWOOD</h1>
                             <p class="project-description">LOGO AND BRANDING</p>
                         </div>
                         <div class="caseStudy-right">
@@ -99,7 +99,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Design brief</h5>
+                        <h2 class="h5">Design brief</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             There is no one-size-fits-all when it comes to building a brand and logo for physical
@@ -124,7 +124,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Findings</h5>
+                        <h2 class="h5">Findings</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Luckily my client was able to articulate what they wanted their brand to represent without
@@ -187,7 +187,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Industry Discovery</h5>
+                        <h2 class="h5">Industry Discovery</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             During this phase of the process, I began to research what kinds of logos competitors and
@@ -217,7 +217,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Color exploration</h5>
+                        <h2 class="h5">Color exploration</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             As I was selecting a color, I wanted to deviate from what I found above. I used a bit of
@@ -237,7 +237,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-32">
-                        <h5>Color palette</h5>
+                        <h2 class="h5">Color palette</h2>
                         <div class="block-border"></div>
                     </div>
                 </section>
@@ -257,7 +257,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Concepts</h5>
+                        <h2 class="h5">Concepts</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             I played around with the idea of a leaf as a focal point. The leaf in and of itself
@@ -273,7 +273,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-32">
-                        <h5>Selected Design</h5>
+                        <h2 class="h5">Selected Design</h2>
                         <div class="block-border"></div>
                     </div>
                 </section>
@@ -284,7 +284,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-32">
-                        <h5>Visual Identity: Business card concepts</h5>
+                        <h2 class="h5">Visual Identity: Business card concepts</h2>
                         <div class="block-border"></div>
                     </div>
                 </section>
@@ -294,16 +294,11 @@
                         id="cardConcept"
                         src="images/bblBusinessCardConcepts.webp" width="828" height="327" loading="lazy" decoding="async"
                         alt="Body by Lockwood Business Card Concepts" />
-                    <!-- The Modal
-                <div id="myModal" class="modal">
-                    <span class="close">CLOSE</span>
-                    <img class="modal-content" id="img01">
-                </div> -->
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-32">
-                        <h5>Visual Identity: Selected design</h5>
+                        <h2 class="h5">Visual Identity: Selected design</h2>
                         <div class="block-border"></div>
                     </div>
                 </section>
@@ -323,9 +318,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwood11/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch

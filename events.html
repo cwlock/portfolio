@@ -1,15 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>Facebook Events: Off-Platform Invites – Chris Lockwood</title>
+        <meta name="description" content="Case study: leading product design for off-platform invites on Facebook Events, so people can invite and RSVP across SMS, email and Messenger." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood – Facebook Events Case Study</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/events.html" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="article" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="Facebook Events: Off-Platform Invites – Chris Lockwood" />
+        <meta property="og:description" content="Case study: leading product design for off-platform invites on Facebook Events, so people can invite and RSVP across SMS, email and Messenger." />
+        <meta property="og:url" content="https://www.chrislockwood.me/events.html" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/events.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,48 +28,40 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
-
-        <!-- Font Awesome CDN -->
-        <script src="https://kit.fontawesome.com/52e4418409.js" crossorigin="anonymous"></script>
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body class="dark-hero">
+        <a class="skip-link" href="#events">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -79,7 +79,7 @@
                 <section class="container">
                     <div class="bing-title-group paddingTop-100 paddingBottom-64 background-f5 overflow">
                         <div class="caseStudy-left">
-                            <h4 class="project-title">FACEBOOK EVENTS: OFF-PLATFORM INVITES</h4>
+                            <h1 class="h4 project-title">FACEBOOK EVENTS: OFF-PLATFORM INVITES</h1>
                             <p class="project-description">MOBILE AND DESKTOP DESIGN</p>
                         </div>
                         <div class="caseStudy-right">
@@ -106,7 +106,7 @@
                 <section class="container">
                     <div class="text-block paddingBottom-64">
                         <!--paddingTop-100-->
-                        <h5>Introduction: Reimagining How We Invite</h5>
+                        <h2 class="h5">Introduction: Reimagining How We Invite</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Facebook Events was a widely used tool for social planning, but it hadn't fully adapted to
@@ -140,7 +140,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Key Contributions</h5>
+                        <h2 class="h5">Key Contributions</h2>
                         <div class="block-border"></div>
                         <ul class="project-list">
                             <li>Led cross-surface invite flow design (FB, IG, off-platform)</li>
@@ -152,9 +152,9 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Problem &amp; Opportunity</h5>
+                        <h2 class="h5">Problem &amp; Opportunity</h2>
                         <div class="block-border"></div>
-                        <h6 class="marginBottom-0">The Limits of a Platform-Centric Invite Model</h6>
+                        <h3 class="h6 marginBottom-0">The Limits of a Platform-Centric Invite Model</h3>
                         <p class="project-block-text multi-para">
                             At the time, Facebook Events operated within a closed-loop ecosystem. Sending or receiving
                             an invite required users to be logged into Facebook and often connected to the host. That
@@ -182,7 +182,7 @@
                             people were organizing plans across group texts, Discord servers, email, and even Google
                             Calendars.
                         </p>
-                        <h6 class="marginBottom-0">Usage Patterns and Data Signals</h6>
+                        <h3 class="h6 marginBottom-0">Usage Patterns and Data Signals</h3>
                         <p class="project-block-text multi-para">
                             Our research identified three primary user segments that would benefit from an expanded
                             invite system:
@@ -220,7 +220,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h6 class="marginBottom-0">Who We Were Designing For</h6>
+                        <h3 class="h6 marginBottom-0">Who We Were Designing For</h3>
                         <p class="project-block-text multi-para">
                             This wasn’t just about casual social invites. Through both qualitative and quantitative
                             signals, we identified three key user segments we were building for:
@@ -267,7 +267,7 @@
                             ecosystem.
                         </p>
 
-                        <h6 class="marginBottom-0">The Business Opportunity</h6>
+                        <h3 class="h6 marginBottom-0">The Business Opportunity</h3>
                         <p class="project-block-text multi-para">
                             While user needs were front and center, this work also aligned closely with Facebook’s
                             broader strategic goals. Specifically:
@@ -300,9 +300,9 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-32">
-                        <h5>Discovery &amp; Research</h5>
+                        <h2 class="h5">Discovery &amp; Research</h2>
                         <div class="block-border"></div>
-                        <h6 class="marginBottom-0">Framing the Problem Across Contexts</h6>
+                        <h3 class="h6 marginBottom-0">Framing the Problem Across Contexts</h3>
                         <p class="project-block-text multi-para">
                             Building on the personas outlined earlier, we conducted research to explore how these users
                             actually coordinated events in the real world. This helped us understand not just who we
@@ -346,7 +346,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h6 class="marginBottom-16">Key Patterns That Emerged</h6>
+                        <h3 class="h6 marginBottom-16">Key Patterns That Emerged</h3>
                         <ol class="project-list ordered-list">
                             <li>
                                 <b>Trust &amp; Context Matter for Invite Recipients</b>
@@ -389,7 +389,7 @@
                                 </ul>
                             </li>
                         </ol>
-                        <h6 class="marginBottom-16">Design Implications</h6>
+                        <h3 class="h6 marginBottom-16">Design Implications</h3>
                         <p class="project-block-text multi-para">
                             These insights shaped early design direction in three major ways:
                         </p>
@@ -413,7 +413,7 @@
                             broad, and the behaviors were already happening—we just needed to design better, more
                             cohesive experiences to support them.
                         </p>
-                        <h6 class="marginBottom-16">Discovery via Instagram Surfaces</h6>
+                        <h3 class="h6 marginBottom-16">Discovery via Instagram Surfaces</h3>
                         <p class="project-block-text">
                             While much of our focus was on Facebook invite flows, we also uncovered social planning
                             behaviors happening on Instagram—particularly through DMs and Stories. For younger and more
@@ -437,11 +437,11 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Defining the Problem</h5>
+                        <h2 class="h5">Defining the Problem</h2>
                         <div class="block-border"></div>
-                        <h6 class="marginBottom-0">
+                        <h3 class="h6 marginBottom-0">
                             Designing for Flexibility, Trust, and Actionability—Without the Platform Crutch
-                        </h6>
+                        </h3>
                         <p class="project-block-text multi-para">
                             The core challenge wasn’t simply about allowing people to share an event link—it was about
                             creating a meaningful, trustworthy, and actionable experience for recipients who weren’t on
@@ -466,7 +466,7 @@
                             src="images/events_trust-friction.webp" width="1536" height="1024" loading="lazy" decoding="async"
                             alt="Trust vs. Friction diagram"
                             style="max-width: 100%; border-radius: 8px; margin: 1rem 0" />
-                        <h6 class="marginBottom-0">Who We Were Designing For</h6>
+                        <h3 class="h6 marginBottom-0">Who We Were Designing For</h3>
                         <p class="project-block-text multi-para">
                             We centered our design strategy around three distinct personas, each with different needs
                             and pain points:
@@ -509,7 +509,7 @@
                             clarity.
                         </p>
 
-                        <h6 class="marginBottom-0">Key Constraints &amp; Internal Debates</h6>
+                        <h3 class="h6 marginBottom-0">Key Constraints &amp; Internal Debates</h3>
                         <p class="project-block-text multi-para">
                             Our team aligned early on the opportunity—but aligning on the how was harder. A few major
                             questions sparked ongoing debate across design, product, and privacy/legal teams:
@@ -562,7 +562,7 @@
                             </li>
                         </ol>
 
-                        <h6 class="marginBottom-0">Problem Definition (What We Were Solving)</h6>
+                        <h3 class="h6 marginBottom-0">Problem Definition (What We Were Solving)</h3>
                         <p class="project-block-text">Ultimately, we defined the design challenge as:</p>
                         <blockquote class="custom-quote remove-weight ital">
                             Design an invitation experience that lets event creators reach anyone, regardless of
@@ -578,9 +578,9 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Exploration &amp; Iteration</h5>
+                        <h2 class="h5">Exploration &amp; Iteration</h2>
                         <div class="block-border"></div>
-                        <h6 class="marginBottom-0">Mapping the Flow: From Invite to RSVP Without the Walls</h6>
+                        <h3 class="h6 marginBottom-0">Mapping the Flow: From Invite to RSVP Without the Walls</h3>
                     </div>
                 </section>
 
@@ -616,7 +616,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h6 class="marginBottom-0">Early Concepts: Invite Link Previews</h6>
+                        <h3 class="h6 marginBottom-0">Early Concepts: Invite Link Previews</h3>
                         <p class="project-block-text multi-para">
                             We explored multiple layouts and levels of event detail for off-platform guests. Key
                             variations included:
@@ -649,7 +649,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h6 class="marginBottom-0">Send Flow Iterations</h6>
+                        <h3 class="h6 marginBottom-0">Send Flow Iterations</h3>
                         <p class="project-block-text multi-para">
                             For event creators, we tested multiple invite workflows:
                         </p>
@@ -672,7 +672,7 @@
                             anything—it just works.”
                         </blockquote>
 
-                        <h6 class="marginBottom-0">Balancing Simplicity and Safety</h6>
+                        <h3 class="h6 marginBottom-0">Balancing Simplicity and Safety</h3>
                         <p class="project-block-text multi-para">
                             Designing a no-login RSVP flow brought up technical and trust challenges. We tested multiple
                             RSVP states:
@@ -691,7 +691,7 @@
                             prompt to sign in for updates, reminders, or editing.
                         </p>
 
-                        <h6 class="marginBottom-0">Design, PM, and Privacy Collab Loops</h6>
+                        <h3 class="h6 marginBottom-0">Design, PM, and Privacy Collab Loops</h3>
                         <p class="project-block-text multi-para">This phase involved close iteration with:</p>
                         <ul class="project-list paddingBottom-16">
                             <li><b>Privacy/legal</b> (to define what info could be shown off-platform)</li>
@@ -703,7 +703,7 @@
                             design sprint that surfaced trust-based concerns around preview metadata.
                         </p>
 
-                        <h6 class="marginBottom-16">What Stuck and What Got Cut</h6>
+                        <h3 class="h6 marginBottom-16">What Stuck and What Got Cut</h3>
                         <p class="project-block-text multi-para">✅ Kept</p>
                         <ul class="project-list paddingBottom-16">
                             <li>Host name and photo as anchor of invite trust</li>
@@ -735,9 +735,9 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Final Design</h5>
+                        <h2 class="h5">Final Design</h2>
                         <div class="block-border"></div>
-                        <h6 class="marginBottom-16">What we shipped</h6>
+                        <h3 class="h6 marginBottom-16">What we shipped</h3>
                         <p class="project-block-text paddingBottom-16"><b>📲 Off-Platform Invite Flows</b></p>
                         <ul class="project-list paddingBottom-16">
                             <li>
@@ -787,7 +787,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Reflections &amp; What I Learned</h5>
+                        <h2 class="h5">Reflections &amp; What I Learned</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text paddingBottom-16">
                             This project challenged how I thought about platform boundaries, user identity, and trust. I
@@ -804,14 +804,14 @@
                             It also taught me how much small details—like leading with a host’s name—can shift trust and
                             behavior in major ways.
                         </p>
-                        <h6 class="marginBottom-16">Looking Ahead</h6>
+                        <h3 class="h6 marginBottom-16">Looking Ahead</h3>
                         <p class="project-block-text">
                             This project laid the foundation for event planning beyond Facebook—across Messenger, SMS,
                             Email, and Instagram. The work around IG invite flows and guest visibility pointed toward a
                             future of truly cross-surface coordination, where users don't have to think about which app
                             they're in—just who they're trying to connect with.
                         </p>
-                        <h6 class="marginBottom-16">Peer Quotes / Endorsements</h6>
+                        <h3 class="h6 marginBottom-16">Peer Quotes / Endorsements</h3>
                         <blockquote class="custom-quote">
                             “Chris was the design voice of reason during the messiest parts of this project.”<br /><span
                                 class="remove-weight"
@@ -831,7 +831,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Outcomes &amp; Impact</h5>
+                        <h2 class="h5">Outcomes &amp; Impact</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text paddingBottom-16">
                             While some metrics are confidential, here are high-level outcomes post-launch:
@@ -852,7 +852,7 @@
 
                 <section class="container paddingBottom-64">
                     <div class="text-block">
-                        <h5>What I’d Do Differently</h5>
+                        <h2 class="h5">What I’d Do Differently</h2>
                         <div class="block-border"></div>
                         <ul class="project-list paddingBottom-16">
                             <li>
@@ -887,9 +887,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwood11/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch

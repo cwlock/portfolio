@@ -1,15 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>Facebook Gaming: Tournaments – Chris Lockwood</title>
+        <meta name="description" content="Case study: designing the first tournament experience built into Facebook Gaming, from blank canvas to MVP, for players, viewers and organizers." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/gaming.html" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="article" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="Facebook Gaming: Tournaments – Chris Lockwood" />
+        <meta property="og:description" content="Case study: designing the first tournament experience built into Facebook Gaming, from blank canvas to MVP, for players, viewers and organizers." />
+        <meta property="og:url" content="https://www.chrislockwood.me/gaming.html" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/gaming.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,48 +28,40 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
-
-        <!-- Font Awesome CDN -->
-        <script src="https://kit.fontawesome.com/52e4418409.js" crossorigin="anonymous"></script>
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body class="dark-hero">
+        <a class="skip-link" href="#fbg">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -79,7 +79,7 @@
                 <section class="container">
                     <div class="bing-title-group paddingTop-100 paddingBottom-64 background-f5 overflow">
                         <div class="caseStudy-left">
-                            <h4 class="project-title">FACEBOOK GAMING: TOURNAMENTS</h4>
+                            <h1 class="h4 project-title">FACEBOOK GAMING: TOURNAMENTS</h1>
                             <p class="project-description">MOBILE AND DESKTOP DESIGN</p>
                         </div>
                         <div class="caseStudy-right">
@@ -106,18 +106,13 @@
                 <section class="container">
                     <div class="text-block paddingBottom-64">
                         <!--paddingTop-100-->
-                        <h5>Project Overview</h5>
+                        <h2 class="h5">Project Overview</h2>
                         <div class="block-border"></div>
-                        <h6 class="marginBottom-16">Building Competitive Infrastructure from the Ground Up</h6>
+                        <h3 class="h6 marginBottom-16">Building Competitive Infrastructure from the Ground Up</h3>
                         <p class="project-block-text multi-para">
                             Facebook Gaming had strong momentum with streamers and community play—but no built-in
                             tournament system. Competitions were happening informally through Messenger threads,
                             off-platform brackets, and patchwork tools.
-                        </p>
-                        <p class="project-block-text multi-para">
-                            I led design on the first-ever tournament experience built natively into Facebook
-                            Gaming—from blank canvas to MVP and beyond. My role was to define how players, viewers, and
-                            organizers would navigate and engage with tournaments: before, during, and after each match.
                         </p>
                         <p class="project-block-text">
                             I led design on the first-ever tournament experience built natively into Facebook
@@ -129,7 +124,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>WHY ARE WE BUILDING THIS</h5>
+                        <h2 class="h5">WHY ARE WE BUILDING THIS</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             College students are an essential cohort for Facebook and Facebook Gaming. For Facebook,
@@ -151,7 +146,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Challenge</h5>
+                        <h2 class="h5">The Challenge</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Originally our focus was on IRL, most of which completely stopped due to COVID.. We had to
@@ -185,7 +180,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>My Role</h5>
+                        <h2 class="h5">My Role</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             I co-lead and eventually led the design effort. Our team didn’t have a PM for an extended
@@ -193,7 +188,7 @@
                             timelines and expectations for leadership. I worked with many XFN partners, which included:
                             Events - our Primary partner during the initial phases, Watch, and Gaming Video.
                         </p>
-                        <h6 class="marginBottom-16">Key contributions</h6>
+                        <h3 class="h6 marginBottom-16">Key contributions</h3>
                         <ul class="project-list">
                             <li>Redefined the tournament navigation architecture across use cases</li>
                             <li>Developed the UX framework for dynamic bracket progress</li>
@@ -205,7 +200,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Main Tasks</h5>
+                        <h2 class="h5">Main Tasks</h2>
                         <div class="block-border"></div>
                         <ul class="project-list">
                             <li>Users insights</li>
@@ -223,7 +218,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Core Team</h5>
+                        <h2 class="h5">Core Team</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Myself, Alex Lacey, Tina Gu, Mina Abouseif, GB Lee and others comprised the early
@@ -232,38 +227,10 @@
                     </div>
                 </section>
 
-                <!--<section class="container">
-                <div class="text-block overflow paddingBottom-64">
-                    <h5>Primary Design Toolkit</h5>
-                    <div class="block-border"></div>
-                    <div class="icon-stack">
-                        <div>
-                            <i class="fab fa-sketch fa-5x"></i>
-                            <caption>Sketch</caption>
-                        </div>
-                        <div>
-                            <i class="fab fa-invision fa-5x"></i>
-                            <caption>InVison</caption>
-                        </div>
-                        <div>
-                            <i class="fab fa-confluence fa-5x"></i>
-                            <caption>Confluence</caption>
-                        </div>
-                        <div>
-                            <i class="fas fa-pencil-ruler fa-5x"></i>
-                            <caption>Paper &amp; Pencil</caption>
-                        </div>
-                        <div>
-                            <i class="fas fa-sticky-note fa-5x"></i>
-                            <caption>Sticky Notes</caption>
-                        </div>
-                    </div>
-                </div>
-            </section>-->
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Our Goal</h5>
+                        <h2 class="h5">Our Goal</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             We wanted to develop a web and mobile solution to let our users organize create and run
@@ -275,22 +242,22 @@
 
                 <section class="container gaming-users paddingBottom-16">
                     <div class="text-block paddingBottom-16">
-                        <h5>Who are we building for?</h5>
+                        <h2 class="h5">Who are we building for?</h2>
                         <div class="block-border"></div>
                     </div>
                     <div class="user">
                         <img src="images/TO.svg" alt="Device Mockup" />
-                        <h6>Tournament Organizer</h6>
+                        <h3 class="h6">Tournament Organizer</h3>
                         <p>Creates, runs, and moderates</p>
                     </div>
                     <div class="user">
                         <img src="images/participant.svg" alt="Device Mockup" />
-                        <h6>Participant</h6>
+                        <h3 class="h6">Participant</h3>
                         <p>Anyone who can register can participate</p>
                     </div>
                     <div class="user">
                         <img src="images/spectator.svg" alt="Device Mockup" />
-                        <h6>Spectator</h6>
+                        <h3 class="h6">Spectator</h3>
                         <p>Watches and follows the tournament</p>
                     </div>
                 </section>
@@ -348,7 +315,7 @@
                 </section>
 
                 <div class="text-block paddingBottom-16">
-                    <h5>User Journey</h5>
+                    <h2 class="h5">User Journey</h2>
                     <div class="block-border"></div>
                 </div>
                 <section class="compete">
@@ -377,7 +344,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Key Design Tradeoffs</h5>
+                        <h2 class="h5">Key Design Tradeoffs</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Designing a tournament system from scratch meant balancing real-time clarity with inevitable
@@ -407,13 +374,13 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Creation</h5>
+                        <h2 class="h5">Creation</h2>
                         <div class="block-border"></div>
                         <img
                             class="gamingPersona gamingPersonaCreation"
                             src="images/creationPersona1.webp" width="468" height="120" loading="lazy" decoding="async"
                             alt="Persona" />
-                        <h6 class="marginBottom-0">Context</h6>
+                        <h3 class="h6 marginBottom-0">Context</h3>
                         <p class="project-block-text">
                             Creation is the first step to any tournament. The original design concept was to create an
                             event and add tournaments to the event. This 1 to many structure would allow our users to
@@ -421,7 +388,7 @@
                             played, new sets of rules per bracket, and different start dates and times, all within a
                             single event.
                         </p>
-                        <h6 class="marginBottom-0">Key areas that affected how a tournament would run:</h6>
+                        <h3 class="h6 marginBottom-0">Key areas that affected how a tournament would run:</h3>
                         <ul class="project-list paddingBottom-16">
                             <li>
                                 Bracket type - the view of the bracket changed depending on the style. Round Robin,
@@ -445,7 +412,7 @@
                                 Teams - checking this option directly impacted the way a user signs up to participate.
                             </li>
                         </ul>
-                        <h6 class="marginBottom-0">Why we made a change from the old model</h6>
+                        <h3 class="h6 marginBottom-0">Why we made a change from the old model</h3>
                         <p class="project-block-text">
                             The tournament within a tournament event structure was confusing to our users, and awareness
                             was low. Facebook created a mental model for how an event should be structured; a single
@@ -458,13 +425,13 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">1-to-n participants</h6>
+                    <h3 class="h6 marginBottom-16">1-to-n participants</h3>
                     <img class="paddingBottom-32" src="images/creation1.webp" width="1188" height="932" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h6 class="marginBottom-0">Results</h6>
+                        <h3 class="h6 marginBottom-0">Results</h3>
                         <p class="project-block-text multi-para">
                             Research showed that the Event-based creation flow resolved the confusion users experienced
                             with the larger “event” versus the bracket-level “tournaments” within it.
@@ -482,25 +449,25 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">1-to-1 participants</h6>
+                    <h3 class="h6 marginBottom-16">1-to-1 participants</h3>
                     <img class="paddingBottom-32" src="images/creation2.webp" width="1673" height="938" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Discovery</h5>
+                        <h2 class="h5">Discovery</h2>
                         <div class="block-border"></div>
                         <img
                             class="gamingPersona gamingPersonaDisocery"
                             src="images/discoveryPersona1.webp" width="608" height="120" loading="lazy" decoding="async"
                             alt="Persona" />
-                        <h6 class="marginBottom-0">Context</h6>
+                        <h3 class="h6 marginBottom-0">Context</h3>
                         <p class="project-block-text">
                             Discovery is the second step in the journey. This step allowed people to find and register
                             for the tournaments. Restrictive registration types limited organic discoverability
                             prompting me to focus on an invite interaction.
                         </p>
-                        <h6 class="marginBottom-0">Problem</h6>
+                        <h3 class="h6 marginBottom-0">Problem</h3>
                         <p class="project-block-text multi-para">
                             First problem was when to invite participants - it was a challenge to figure out the
                             appropriate time to prompt the Organizer to invite people to play. I explored the first
@@ -519,7 +486,7 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Initial Iterations</h6>
+                    <h3 class="h6 marginBottom-16">Initial Iterations</h3>
                     <img class="paddingBottom-32" src="images/discovery1.webp" width="1376" height="926" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
@@ -539,19 +506,19 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Final Decision</h6>
+                    <h3 class="h6 marginBottom-16">Final Decision</h3>
                     <img class="paddingBottom-32" src="images/discovery2.webp" width="1673" height="937" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Register</h5>
+                        <h2 class="h5">Register</h2>
                         <div class="block-border"></div>
                         <img
                             class="gamingPersona gamingPersonaRegister"
                             src="images/registerPersona1.webp" width="472" height="120" loading="lazy" decoding="async"
                             alt="Persona" />
-                        <h6 class="marginBottom-0">Context</h6>
+                        <h3 class="h6 marginBottom-0">Context</h3>
                         <p class="project-block-text">
                             The third step in the Journey was registration. This was either solo or team based. Teams
                             registration allows multiple players to play on a single team in Halo or Call of Duty games,
@@ -559,13 +526,13 @@
                             and create a new team or join an existing one, I found that filling those teams presents its
                             own set of problems.
                         </p>
-                        <h6 class="marginBottom-0">Problem</h6>
+                        <h3 class="h6 marginBottom-0">Problem</h3>
                         <p class="project-block-text multi-para">
                             Initially, I relied on the participants to fill their teams, but a tournament often started
                             with 2 or 3 members missing out of a four-person team. I explored options to disqualify
                             unfilled teams, but that seemed a little forceful.
                         </p>
-                        <h6 class="marginBottom-0">Solution 1</h6>
+                        <h3 class="h6 marginBottom-0">Solution 1</h3>
                         <p class="project-block-text">
                             Instead, I’ve been exploring the idea of team mergers where I suggest a team to join if you
                             have unfilled spots, which I hypothesized could help build connections between participants
@@ -573,7 +540,7 @@
                             decrease the number of stranded teams/players, increase tournament quality, and move our
                             success metrics.
                         </p>
-                        <h6 class="marginBottom-0">Solution 2</h6>
+                        <h3 class="h6 marginBottom-0">Solution 2</h3>
                         <p class="project-block-text">
                             Additionally, I introduced team invitations, where I utilized some of my previous "invite to
                             register" iterations. This allowed unique links to be connected to an individual team where
@@ -583,7 +550,7 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Teams</h6>
+                    <h3 class="h6 marginBottom-16">Teams</h3>
                     <img class="paddingBottom-32" src="images/register1.webp" width="1580" height="901" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
@@ -607,19 +574,19 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Solo</h6>
+                    <h3 class="h6 marginBottom-16">Solo</h3>
                     <img class="paddingBottom-32" src="images/register2.webp" width="1673" height="937" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Check-in</h5>
+                        <h2 class="h5">Check-in</h2>
                         <div class="block-border"></div>
                         <img
                             class="gamingPersona gamingPersonaRegister"
                             src="images/registerPersona1.webp" width="472" height="120" loading="lazy" decoding="async"
                             alt="Persona" />
-                        <h6 class="marginBottom-0">Context</h6>
+                        <h3 class="h6 marginBottom-0">Context</h3>
                         <p class="project-block-text multi-para">
                             A big problem I had to solve was getting people to show up to the tournament for it to run
                             successfully. I noticed that many would register but not attend, and it could potentially
@@ -654,7 +621,7 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Previous Iterations</h6>
+                    <h3 class="h6 marginBottom-16">Previous Iterations</h3>
                     <img class="paddingBottom-32" src="images/checkin1.webp" width="1550" height="878" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
@@ -675,19 +642,19 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Final Decision</h6>
+                    <h3 class="h6 marginBottom-16">Final Decision</h3>
                     <img class="paddingBottom-32" src="images/checkin2.webp" width="1728" height="937" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Manage</h5>
+                        <h2 class="h5">Manage</h2>
                         <div class="block-border"></div>
-                        <h6 class="marginBottom-0">Context</h6>
+                        <h3 class="h6 marginBottom-0">Context</h3>
                         <p class="project-block-text">
                             The 4th step in the journey is the management tools to keep the tournament running smoothly.
                         </p>
-                        <h6 class="marginBottom-0">Seeding</h6>
+                        <h3 class="h6 marginBottom-0">Seeding</h3>
                         <p class="project-block-text multi-para">
                             The original seeding design was simply a list of participants in the order they registered.
                             Like I mentioned earlier, seeding becomes important when preventing highly skilled players
@@ -695,7 +662,7 @@
                             frustrated users. Like many competitive brackets in the wild, people expect to see the best
                             2 players or teams compete in the final rounds.
                         </p>
-                        <h6 class="marginBottom-0">Probelm</h6>
+                        <h3 class="h6 marginBottom-0">Probelm</h3>
                         <p class="project-block-text">The original design falls short in a few areas:</p>
                         <ul class="project-list paddingBottom-16">
                             <li>Seed placement didn't show until a user interacted with the CTA.</li>
@@ -716,7 +683,7 @@
 
                 <section class="gamingMocks">
                     <img class="gamingPersona gamingPersonaRegister" src="images/managePersona1.webp" width="472" height="120" loading="lazy" decoding="async" alt="Persona" />
-                    <h6 class="marginBottom-16">Original Design</h6>
+                    <h3 class="h6 marginBottom-16">Original Design</h3>
                     <img class="paddingBottom-32" src="images/manage1.webp" width="1550" height="884" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
@@ -746,7 +713,7 @@
 
                 <section class="gamingMocks">
                     <img class="gamingPersona gamingPersonaDisocery" src="images/managePersona2.webp" width="608" height="120" loading="lazy" decoding="async" alt="Persona" />
-                    <h6 class="marginBottom-16">Concept</h6>
+                    <h3 class="h6 marginBottom-16">Concept</h3>
                     <img class="paddingBottom-32" src="images/manage2.webp" width="1554" height="909" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
@@ -755,7 +722,7 @@
                         <p class="project-block-text">
                             Another important management step was bracket navigation and functionality
                         </p>
-                        <h6 class="marginBottom-0">Bracket Navigation</h6>
+                        <h3 class="h6 marginBottom-0">Bracket Navigation</h3>
                         <p class="project-block-text multi-para">
                             The structure of a tournament can be pretty complex the larger it gets. Stages, pools,
                             rounds, and matches are all bits and pieces of the larger puzzle and all ladder up. For
@@ -773,7 +740,7 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Original Design</h6>
+                    <h3 class="h6 marginBottom-16">Original Design</h3>
                     <img class="paddingBottom-32" src="images/manage3.webp" width="999" height="905" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
@@ -791,13 +758,13 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Final Decision</h6>
+                    <h3 class="h6 marginBottom-16">Final Decision</h3>
                     <img class="paddingBottom-32" src="images/manage4.webp" width="1673" height="937" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-16">
-                        <h5>Compete</h5>
+                        <h2 class="h5">Compete</h2>
                         <div class="block-border"></div>
                         <img
                             class="gamingPersona gamingPersona-3 paddingBottom-32"
@@ -836,13 +803,13 @@
                 </section>
 
                 <section class="gamingMocks">
-                    <h6 class="marginBottom-16">Concepts</h6>
+                    <h3 class="h6 marginBottom-16">Concepts</h3>
                     <img class="paddingBottom-32" src="images/compete1.webp" width="1444" height="930" loading="lazy" decoding="async" alt="Device Mockup" />
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Well, How did we do?</h5>
+                        <h2 class="h5">Well, How did we do?</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             We were averaging roughly <span class="highlight"> 400k users</span> on a weekly basis
@@ -871,7 +838,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>What our users are saying</h5>
+                        <h2 class="h5">What our users are saying</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">They had mixed reactions:</p>
                         <ul class="project-list paddingBottom-16">
@@ -912,7 +879,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>What I learned from all of this</h5>
+                        <h2 class="h5">What I learned from all of this</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">Starting from ground zero can provide freedom:</p>
                         <ul class="project-list paddingBottom-16">
@@ -945,7 +912,7 @@
 
                 <section class="container paddingBottom-32">
                     <div class="text-block">
-                        <h5>What might I do differently?</h5>
+                        <h2 class="h5">What might I do differently?</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Utilize more rolling research - The rolling research I did utilize proved to be pretty
@@ -989,9 +956,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwood11/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch

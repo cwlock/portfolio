@@ -1,15 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>Microsoft Office Add-ins – Chris Lockwood</title>
+        <meta name="description" content="Case study: consulting third parties at Microsoft to improve the quality and usage of their Office Add-ins, from usability testing to a design toolkit." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/add-in.html" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="article" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="Microsoft Office Add-ins – Chris Lockwood" />
+        <meta property="og:description" content="Case study: consulting third parties at Microsoft to improve the quality and usage of their Office Add-ins, from usability testing to a design toolkit." />
+        <meta property="og:url" content="https://www.chrislockwood.me/add-in.html" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/add-in.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,48 +28,40 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
-
-        <!-- Font Awesome CDN -->
-        <script src="https://kit.fontawesome.com/52e4418409.js" crossorigin="anonymous"></script>
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body class="dark-hero">
+        <a class="skip-link" href="#add-in">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -79,7 +79,7 @@
                 <section class="container">
                     <div class="bing-title-group paddingTop-100 paddingBottom-100 background-f5 overflow">
                         <div class="caseStudy-left">
-                            <h4 class="project-title">Office Add-ins</h4>
+                            <h1 class="h4 project-title">Office Add-ins</h1>
                             <p class="project-description">Web and desktop app design</p>
                         </div>
                         <div class="caseStudy-right">
@@ -97,7 +97,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Let's Add Some Context</h5>
+                        <h2 class="h5">Let's Add Some Context</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Over the years Microsoft has enabled users to add custom commands and new features to Office
@@ -114,7 +114,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Team and My Role</h5>
+                        <h2 class="h5">The Team and My Role</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             During my time on the Office Add-in project, I consulted 3rd parties on a regular basis and
@@ -130,7 +130,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Goal</h5>
+                        <h2 class="h5">The Goal</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             The project's primary focus was to consult with 3rd parties and help them create an add-in
@@ -144,7 +144,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The User(s)</h5>
+                        <h2 class="h5">The User(s)</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             As mentioned, I worked with large 3rd parties like Starbucks, Facebook, and Adobe, helping
@@ -161,7 +161,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Needs</h5>
+                        <h2 class="h5">The Needs</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Each user had their own individual needs. Some required just a detailed heuristic analysis,
@@ -179,7 +179,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Client Consultation: The approach</h5>
+                        <h2 class="h5">Client Consultation: The approach</h2>
                         <div class="block-border"></div>
                         <ul class="project-list-flush">
                             <li><b>Scope:</b> A list of Office Apps and networks I used to test the Add-in</li>
@@ -201,7 +201,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Client Showcase: LucidChart</h5>
+                        <h2 class="h5">Client Showcase: LucidChart</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text subheading">Scope</p>
                         <ul class="project-list">
@@ -281,14 +281,13 @@
                 <section class="container">
                     <div class="text-block paddingBottom-64">
                         <p class="project-block-text subheading">Usability Study Outline</p>
-                        <ul class="project-list-flush">
+                        <ul class="project-list-flush project-list-spaced">
                             <li>
-                                <b>Purpose:</b> The primary purpose of the LicidChart usability test was to uncover how
+                                <b>Purpose:</b> The primary purpose of the LucidChart usability test was to uncover how
                                 users interacted with the LucidChart Add-in. We wanted to collect verbal feedback on the
                                 different pain points and successes of the Add-in to improve the retention rates and
                                 average monthly users.
                             </li>
-                            <br />
                             <li>
                                 <b>Schedule:</b> In order to get quick results, I utilized usertesting.com. This allowed
                                 me to perform a remote unmoderated study and get the results back in less than 24 hours.
@@ -303,25 +302,22 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <ul class="project-list-flush">
+                        <ul class="project-list-flush project-list-spaced">
                             <li>
                                 <b>Sessions:</b> I utilized 2 tests. The 2nd test was a slightly modified version of the
                                 1st. I decided to run a 2nd test due to the user's misunderstanding of the task
                                 instructions.
                             </li>
-                            <br />
                             <li>
                                 <b>Equipment:</b> I required each of the participants to be Windows users on a PC having
                                 used Microsoft Office in the past.
                             </li>
-                            <br />
                             <li>
                                 <b>Participants:</b> Over the course of the 2 tests I used 10 individuals. Each
                                 participant must have never used an Add-in. They were required to be Windows based users
                                 with some Office 365 experience. Lastly, they must be familiar with LucidChart and the
                                 servies they provide.
                             </li>
-                            <br />
                             <li>
                                 <b>Scenarios:</b> Each task was focused on the main functionalities. Users were also
                                 asked to do actions rather than asking them how they would do actions. I tried to be as
@@ -363,13 +359,12 @@
                 <section class="container">
                     <div class="text-block paddingBottom-64">
                         <p class="project-block-text subheading">The Deliverables</p>
-                        <ul class="project-list-flush">
+                        <ul class="project-list-flush project-list-spaced">
                             <li>
                                 <b>Consultation Deck:</b> The handoff deck encapsulated each of the items mentioned
                                 above: the scope, assumptions, areas of improvement, design recommendations, possible
                                 new scenarios, and the usability test results.
                             </li>
-                            <br />
                             <li>
                                 <b>Add-in Toolkit:</b> The toolkit we provided included documentation on best practices,
                                 guidelines, design language, interface elements, and links to the resources, which
@@ -384,10 +379,10 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Toolkit</h5>
+                        <h2 class="h5">The Toolkit</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text subheading">Add-in Specific Interface Controls</p>
-                        <ul class="project-list-flush">
+                        <ul class="project-list-flush project-list-spaced">
                             <li>
                                 <b>The Problem:</b> Though the Office UI Fabric framework offered an array of different
                                 controls, there were still a few pieces of the puzzle missing. Branding options,
@@ -398,7 +393,6 @@
                                 which resulted in some funky styling to many of the components. Many times the width was
                                 too small to fit the component itself.
                             </li>
-                            <br />
                             <li>
                                 <b>Research:</b> To begin the process of solving the issues above, I needed to identify
                                 common practices where the components are applied. Utilization of the Office Add-in
@@ -409,7 +403,6 @@
                                 references as these were matured well beyond Fabric. The final support included
                                 Microsoft's UX best practices focusing on a set of tenets and traps.
                             </li>
-                            <br />
                             <li>
                                 <b>To the Drawing Board:</b> Soon after my research I jumped into Illustrator and began
                                 creating lo-fi vector drawings, which I would place into mock add-ins or current
@@ -427,7 +420,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>UX Pattern Templates</h5>
+                        <h2 class="h5">UX Pattern Templates</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text subheading">The Deliverable</p>
                         <p class="project-block-text">
@@ -510,7 +503,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>UX Pattern Templates</h5>
+                        <h2 class="h5">UX Pattern Templates</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text subheading">The Problem</p>
                         <p class="project-block-text">
@@ -539,6 +532,7 @@
                             <a
                                 href="https://docs.microsoft.com/en-us/office/dev/add-ins/design/first-run-experience-patterns"
                                 target="_blank"
+                                rel="noopener"
                                 >here</a
                             >.
                         </p>
@@ -551,7 +545,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Code Samples</h5>
+                        <h2 class="h5">Code Samples</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text subheading">The Problem</p>
                         <p class="project-block-text multi-para">
@@ -592,9 +586,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwood11/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch

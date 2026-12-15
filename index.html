@@ -1,15 +1,36 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>Chris Lockwood – Product Designer</title>
+        <meta name="description" content="Chris Lockwood is a product designer. Case studies from Facebook Events, Facebook Gaming, Bing, T-Mobile and Microsoft Office, plus branding work." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="website" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="Chris Lockwood – Product Designer" />
+        <meta property="og:description" content="Chris Lockwood is a product designer. Case studies from Facebook Events, Facebook Gaming, Bing, T-Mobile and Microsoft Office, plus branding work." />
+        <meta property="og:url" content="https://www.chrislockwood.me/" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/home.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
+
+        <!-- Who this site is about, in a form search engines read (schema.org) -->
+        <script type="application/ld+json">
+            {
+                "@context": "https://schema.org",
+                "@type": "Person",
+                "name": "Chris Lockwood",
+                "jobTitle": "Product Designer",
+                "url": "https://www.chrislockwood.me/",
+                "email": "mailto:chris@chrislockwood.me",
+                "sameAs": ["https://www.linkedin.com/in/chrislockwoodaz/", "https://dribbble.com/chrislockwood11"]
+            }
+        </script>
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,44 +41,40 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body>
+        <a class="skip-link" href="#main">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a class="active" href="index.html">WORK</a></li>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -65,7 +82,7 @@
                 </nav>
             </header>
 
-            <main>
+            <main id="main">
                 <h1 class="container">
                     <span class="text-highlight">Hi</span>, I'm Chris Lockwood.<br />I'm a Product Designer.
                 </h1>
@@ -165,23 +182,6 @@
                     </div>
                 </div>
 
-                <!-- Consider Removing
-            <div class="project-container container">
-                <div class="project-header">
-                    <div class="project-text">
-                        <p class="project-type">desktop app design</p>
-                        <p class="project-title">Finance Vertical Explorations</p>
-                        <p class="project-description">Leveraging the O365 services such as SharePoint &amp; Skype via Microsoft Graph.</p>
-                    </div>
-                    <div class="project-button">
-                        <button type="button">READ PROCESS</button>
-                    </div>
-                </div>
-                <div class="project-image">
-                    <img src="images/FinancialVerticalFront.svg" alt="Office Add-in Project Image" />
-                </div>
-            </div>
--->
 
                 <h2 class="container">Graphic Design &amp; Branding</h2>
                 <div class="logo-entry container">
@@ -197,6 +197,7 @@
                         <a
                             href="https://cdn.dribbble.com/userupload/35298988/file/original-fd252ae45cfddc0d99ca4817e75b20b1.png?resize=1024x768&vertical=center"
                             target="_blank"
+                            rel="noopener"
                             class="shot">
                             <img
                                 src="https://cdn.dribbble.com/userupload/35298988/file/original-fd252ae45cfddc0d99ca4817e75b20b1.png?resize=1024x768&vertical=center.png"
@@ -205,6 +206,7 @@
                         <a
                             href="https://cdn.dribbble.com/userupload/32266883/file/original-26fd9666e3aa1064a125e07367577c64.png?resize=1024x683&vertical=center"
                             target="_blank"
+                            rel="noopener"
                             class="shot">
                             <img
                                 src="https://cdn.dribbble.com/userupload/32266883/file/original-26fd9666e3aa1064a125e07367577c64.png?resize=1024x683&vertical=center.png"
@@ -213,6 +215,7 @@
                         <a
                             href="https://cdn.dribbble.com/userupload/28988514/file/original-8435f2ac874ce4c289457530ba4e95d0.jpg?resize=1024x768&vertical=center"
                             target="_blank"
+                            rel="noopener"
                             class="shot">
                             <img
                                 src="https://cdn.dribbble.com/userupload/28988514/file/original-8435f2ac874ce4c289457530ba4e95d0.jpg?resize=1024x768&vertical=center.png"
@@ -221,6 +224,7 @@
                         <a
                             href="https://cdn.dribbble.com/userupload/28988508/file/original-fc3ed4f5ac7b8ad1c7751080a24d0a1b.jpg?resize=1024x768&vertical=center"
                             target="_blank"
+                            rel="noopener"
                             class="shot">
                             <img
                                 src="https://cdn.dribbble.com/userupload/28988508/file/original-fc3ed4f5ac7b8ad1c7751080a24d0a1b.jpg?resize=1024x768&vertical=center.png"
@@ -229,6 +233,7 @@
                         <a
                             href="https://cdn.dribbble.com/userupload/26220427/file/original-5875a72f9d46d1faf34fcd919a01ab45.png?resize=1024x768&vertical=center"
                             target="_blank"
+                            rel="noopener"
                             class="shot">
                             <img
                                 src="https://cdn.dribbble.com/userupload/26220427/file/original-5875a72f9d46d1faf34fcd919a01ab45.png?resize=1024x768&vertical=center.png"
@@ -249,9 +254,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwoodrealtor/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch

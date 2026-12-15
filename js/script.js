@@ -1,134 +1,38 @@
-$(document).ready(function () {
-    "use strict";
-    //Header Scroll
+// Header behaviour shared by every page.
+//
+// This script only switches classes on and off; css/styles.css decides how
+// each state looks (see "Header states" there). It is loaded with `defer`,
+// so the page's HTML is ready by the time it runs.
 
-    $(function () {
-        $(window).on("scroll", function () {
-            if ($(window).scrollTop() > 0) {
-                $("header").addClass("scrolled");
-            } else {
-                //remove the background property so it comes transparent again (defined in your css)
-                $("header").removeClass("scrolled");
-            }
-        });
-    });
+const header = document.querySelector("header");
+const nav = document.getElementById("nav");
+const menuButton = document.getElementById("nav-icon2");
 
-    //Nav
+// Give the header a white background once the page is scrolled.
+function updateHeader() {
+    header.classList.toggle("scrolled", window.scrollY > 0);
+}
+window.addEventListener("scroll", updateHeader, { passive: true });
+updateHeader(); // also right away, in case the page opens part-way down
 
-    $(function () {
-        $("#nav").click(function () {
-            $(this).toggleClass("open");
-            $(this).toggleClass("touch");
-            $("#main-body").toggleClass("lock-scroll");
-            if ($(this).hasClass("open")) {
-                //$('body').addClass('lock-scroll');
-                $("header").css("background-color", "#FFF");
-                $($("nav a").css("color", "#444"));
-                $("#logo img").attr("src", "images/LogoDark.svg");
-                $($("#nav-icon2 span").css("background", "#444"));
-            } else if (!$(this).hasClass("open") && window.location.href.indexOf("events.html") > -1) {
-                //$('body').addClass('lock-scroll');
-                $("#logo img").attr("src", "images/LogoLight.svg");
-                $("header").css("background-color", "");
-                $($("#nav-icon2 span").css("background", "#FFF"));
-            } else if (!$(this).hasClass("open") && window.location.href.indexOf("gaming.html") > -1) {
-                //$('body').addClass('lock-scroll');
-                $("#logo img").attr("src", "images/LogoLight.svg");
-                $("header").css("background-color", "");
-                $($("#nav-icon2 span").css("background", "#FFF"));
-            } else if (!$(this).hasClass("open") && window.location.href.indexOf("bing.html") > -1) {
-                //$('body').addClass('lock-scroll');
-                $("#logo img").attr("src", "images/LogoLight.svg");
-                $("header").css("background-color", "");
-                $($("#nav-icon2 span").css("background", "#FFF"));
-            } else if (!$(this).hasClass("open") && window.location.href.indexOf("tmo.html") > -1) {
-                //$('body').addClass('lock-scroll');
-                $("#logo img").attr("src", "images/LogoLight.svg");
-                $("header").css("background-color", "");
-                $($("#nav-icon2 span").css("background", "#FFF"));
-            } else if (!$(this).hasClass("open") && window.location.href.indexOf("add-in.html") > -1) {
-                //$('body').addClass('lock-scroll');
-                $("#logo img").attr("src", "images/LogoLight.svg");
-                $("header").css("background-color", "");
-                $($("#nav-icon2 span").css("background", "#FFF"));
-            } else {
-                $("header").css("background-color", "");
-                //$('body').removeClass('lock-scroll');
-            }
-        });
-    });
-
-    //Nav switch
-
-    $(function () {
-        if (window.location.href.indexOf("bing") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else if (window.location.href.indexOf("events") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $("nav a").css("color", "#FFF");
-            $("#nav-icon2 span").css("background", "#FFF");
-        } else if (window.location.href.indexOf("gaming") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $("nav a").css("color", "#FFF");
-            $("#nav-icon2 span").css("background", "#FFF");
-        } else if (window.location.href.indexOf("tmo") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else if (window.location.href.indexOf("add-in") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else if ($("#nav").hasClass("open")) {
-            $("#logo img").attr("src", "images/LogoDark.svg");
-            $($("nav a").css("color", "#444"));
-            $($("#nav-icon2 span").css("background", "#444"));
-        } else {
-            $("#logo img").attr("src", "images/LogoDark.svg");
-            $($("nav a").css("color", "#444"));
-            $($("#nav-icon2 span").css("background", "#444"));
-        }
-    });
-
-    $(window).scroll(function () {
-        if ($(document).scrollTop() == 0 && window.location.href.indexOf("bing.html") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else if ($(document).scrollTop() == 0 && window.location.href.indexOf("events.html") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else if ($(document).scrollTop() == 0 && window.location.href.indexOf("gaming.html") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else if ($(document).scrollTop() == 0 && window.location.href.indexOf("tmo.html") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else if ($(document).scrollTop() == 0 && window.location.href.indexOf("add-in.html") > -1) {
-            $("#logo img").attr("src", "images/LogoLight.svg");
-            $($("nav a").css("color", "#FFF"));
-            $($("#nav-icon2 span").css("background", "#FFF"));
-        } else {
-            $("#logo img").attr("src", "images/LogoDark.svg");
-            $($("nav a").css("color", "#444"));
-            $($("#nav-icon2 span").css("background", "#444"));
-        }
-    });
-
-    $(function () {
-        $("#nav-icon2").click(function () {
-            $(this).toggleClass("open");
-        });
-        $("a").on("click", function () {
-            $("#nav-icon2").removeClass("open");
-        });
-    });
-
-    //Dynamic Date
-    document.getElementById("year").textContent = new Date().getFullYear();
+// Mobile menu: the hamburger button opens and closes it; choosing a link
+// or pressing Escape closes it.
+function setMenuOpen(open) {
+    nav.classList.toggle("open", open);
+    menuButton.classList.toggle("open", open); // animates the hamburger into an X
+    menuButton.setAttribute("aria-expanded", open); // tells screen readers
+    document.body.classList.toggle("menu-open", open);
+}
+menuButton.addEventListener("click", () => setMenuOpen(!nav.classList.contains("open")));
+nav.querySelectorAll("a").forEach((link) => {
+    link.addEventListener("click", () => setMenuOpen(false));
 });
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav.classList.contains("open")) {
+        setMenuOpen(false);
+        menuButton.focus();
+    }
+});
+
+// Current year in the footer copyright.
+document.getElementById("year").textContent = new Date().getFullYear();

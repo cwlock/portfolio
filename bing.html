@@ -1,15 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>Bing Maps &amp; Local Redesign – Chris Lockwood</title>
+        <meta name="description" content="Case study: redesigning Bing Maps and Bing Local results for a more modern UI, starting with restaurant results and their micro-interactions." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/bing.html" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="article" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="Bing Maps &amp; Local Redesign – Chris Lockwood" />
+        <meta property="og:description" content="Case study: redesigning Bing Maps and Bing Local results for a more modern UI, starting with restaurant results and their micro-interactions." />
+        <meta property="og:url" content="https://www.chrislockwood.me/bing.html" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/bing.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,45 +28,40 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body class="dark-hero">
+        <a class="skip-link" href="#bing">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -75,7 +78,7 @@
                 <section class="container">
                     <div class="bing-title-group paddingTop-100 background-f5 overflow">
                         <div class="caseStudy-left">
-                            <h4 class="project-title">Bing maps and bing local content redesign</h4>
+                            <h1 class="h4 project-title">Bing maps and bing local content redesign</h1>
                             <p class="project-description">mobile and web design</p>
                         </div>
                         <div class="caseStudy-right">
@@ -93,7 +96,7 @@
 
                 <section class="container">
                     <div class="text-block paddingTop-100 paddingBottom-64">
-                        <h5>My Role</h5>
+                        <h2 class="h5">My Role</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             I began the first effort solo, focusing my attention on the user interface and the
@@ -105,7 +108,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Challenge</h5>
+                        <h2 class="h5">The Challenge</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Although my focus was on single entity results, I needed to understand how the system worked
@@ -126,7 +129,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Content Audit</h5>
+                        <h2 class="h5">Content Audit</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             My first attempt at understanding these questions involved a content audit of all the moving
@@ -144,7 +147,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The mainline answer</h5>
+                        <h2 class="h5">The mainline answer</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             What I found was that the mainline answer showed during the highest ranked result. The
@@ -168,7 +171,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The task pane</h5>
+                        <h2 class="h5">The task pane</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             The task pane displays with high to low relevancy scores; therefore, it is almost always
@@ -212,7 +215,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Assessing the content</h5>
+                        <h2 class="h5">Assessing the content</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             With the system assessment done, it was time to take a look at the finer details within the
@@ -231,7 +234,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Let’s make some changes</h5>
+                        <h2 class="h5">Let’s make some changes</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             I began my next phase by experimenting with a few different layouts focusing on logical
@@ -247,7 +250,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>A little bit of this, a little bit of that</h5>
+                        <h2 class="h5">A little bit of this, a little bit of that</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Many of the iterations had some potential. Yet, with the set of new features looming ahead,
@@ -268,7 +271,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Future steps</h5>
+                        <h2 class="h5">Future steps</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Plans for the next series of iterations included breaking the task pane down head to toe
@@ -288,9 +291,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwood11/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch

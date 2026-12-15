@@ -1,15 +1,23 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
     <head>
         <meta charset="utf-8" />
-        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-        <meta
-            name="description"
-            content="Chris Lockwood's portfolio showcases the User Experience Design, User Interface Design and Front End Development work at Facebook, Microsoft and T-Mobile, in addition to other freelance projects." />
+        <title>T-Mobile Business Hub Connect – Chris Lockwood</title>
+        <meta name="description" content="Case study: designing T-Mobile Business Hub Connect, a web, iOS and Android app that lets people use their phone number from any compatible device." />
         <meta name="author" content="Chris Lockwood" />
-        <!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
-        <title>Chris Lockwood's Portfolio - UX/UI Design, Front End Development</title>
+        <link rel="canonical" href="https://www.chrislockwood.me/tmo.html" />
+
+        <!-- Link previews (LinkedIn, Slack, iMessage, X, ...) -->
+        <meta property="og:type" content="article" />
+        <meta property="og:site_name" content="Chris Lockwood" />
+        <meta property="og:title" content="T-Mobile Business Hub Connect – Chris Lockwood" />
+        <meta property="og:description" content="Case study: designing T-Mobile Business Hub Connect, a web, iOS and Android app that lets people use their phone number from any compatible device." />
+        <meta property="og:url" content="https://www.chrislockwood.me/tmo.html" />
+        <meta property="og:image" content="https://www.chrislockwood.me/images/share/tmo.jpg" />
+        <meta property="og:image:width" content="1200" />
+        <meta property="og:image:height" content="630" />
+        <meta name="twitter:card" content="summary_large_image" />
 
         <!--  Favicon  -->
         <link rel="apple-touch-icon" sizes="120x120" href="apple-touch-icon-120x120.png" />
@@ -20,48 +28,43 @@
         <link rel="manifest" href="site.webmanifest" />
         <link rel="icon" href="favicon.ico" />
 
-        <!-- Google Fonts/Icons -->
-        <link rel="stylesheet" href="https://fonts.googleapis.com/icon?family=Material+Icons" />
-
         <!-- Font Awesome CDN -->
         <script src="https://kit.fontawesome.com/52e4418409.js" crossorigin="anonymous"></script>
+
+        <!-- Fonts (Google Fonts) -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Oswald:wght@200;300;400;500;600;700&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+            rel="stylesheet" />
 
         <!-- Custom CSS -->
         <link href="css/styles.css" rel="stylesheet" />
 
-        <!-- Custom Fonts -->
-        <link
-            href="https://fonts.googleapis.com/css?family=Oswald:200,300,400,500,600,700&display=swap"
-            rel="stylesheet" />
-        <link
-            href="https://fonts.googleapis.com/css?family=Roboto:100,100i,300,300i,400,400i,500,500i,700,700i,900,900i&display=swap"
-            rel="stylesheet" />
-
-        <!-- jQuery -->
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
-
-        <script src="js/script.js"></script>
+        <script src="js/script.js" defer></script>
     </head>
 
-    <body id="main-body">
+    <body class="dark-hero">
+        <a class="skip-link" href="#tmo">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
                     <a href="index.html">
-                        <img src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-dark" src="images/LogoDark.svg" alt="Chris Lockwood – home" />
+                        <img class="logo-light" src="images/LogoLight.svg" alt="Chris Lockwood – home" />
                     </a>
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -79,13 +82,13 @@
                 <section class="container">
                     <div class="bing-title-group paddingTop-100 paddingBottom-100 background-f5 overflow">
                         <div class="caseStudy-left">
-                            <h4 class="project-title">BUSINESS HUB CONNECT</h4>
+                            <h1 class="h4 project-title">BUSINESS HUB CONNECT</h1>
                             <p class="project-description">MOBILE AND DESKTOP APP DESIGN</p>
                         </div>
                         <div class="caseStudy-right">
                             <p>
                                 During my time at T-Mobile, I was tasked with creating a web and mobile (both iOS and
-                                Andriod) application that was going to allow a user to untether from their desk phone
+                                Android) application that was going to allow a user to untether from their desk phone
                                 and let users carry on text and voice conversations between multiple devices seamlessly.
                                 As one of the UX Designers, I worked on many of the critical features utilizing
                                 assumptions and data backed decisions. Over numerous iterations, we were able to release
@@ -98,12 +101,12 @@
 
                 <section class="background-white tmo-mock-1">
                     <img src="images/deviceMockScew.webp" width="800" height="630" loading="lazy" decoding="async" alt="Device Mockup" />
-                    <h1>Use your phone number from any of your compatible devices</h1>
+                    <h2 class="h1">Use your phone number from any of your compatible devices</h2>
                 </section>
 
                 <section class="container">
                     <div class="text-block paddingTop-100 paddingBottom-64">
-                        <h5>Project Overview</h5>
+                        <h2 class="h5">Project Overview</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Over 18 months, T-Mobile set forth an effort to connect all phone lines associated with a
@@ -120,7 +123,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Challenge</h5>
+                        <h2 class="h5">The Challenge</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             In 2018, T-Mobile began an effort to keep its users connected anytime and anywhere they may
@@ -144,7 +147,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>My Role</h5>
+                        <h2 class="h5">My Role</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             I co-lead the UX effort on many of the broad features and epics associated with those
@@ -156,7 +159,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Main Tasks</h5>
+                        <h2 class="h5">Main Tasks</h2>
                         <div class="block-border"></div>
                         <ul class="project-list">
                             <li>Users insights</li>
@@ -172,7 +175,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Core Team</h5>
+                        <h2 class="h5">Core Team</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Myself as UX/UI Designer, Nicole Schmidt as UX/UI Designer, Kirk Myhre as UX/UI Designer,
@@ -183,38 +186,28 @@
 
                 <section class="container">
                     <div class="text-block overflow paddingBottom-64">
-                        <h5>Primary Design Toolkit</h5>
+                        <h2 class="h5">Primary Design Toolkit</h2>
                         <div class="block-border"></div>
                         <div class="icon-stack">
                             <div>
                                 <i class="fab fa-sketch fa-5x"></i>
-                                <caption>
-                                    Sketch
-                                </caption>
+                                <span class="icon-label">Sketch</span>
                             </div>
                             <div>
                                 <i class="fab fa-invision fa-5x"></i>
-                                <caption>
-                                    InVison
-                                </caption>
+                                <span class="icon-label">InVision</span>
                             </div>
                             <div>
                                 <i class="fab fa-confluence fa-5x"></i>
-                                <caption>
-                                    Confluence
-                                </caption>
+                                <span class="icon-label">Confluence</span>
                             </div>
                             <div>
                                 <i class="fas fa-pencil-ruler fa-5x"></i>
-                                <caption>
-                                    Paper &amp; Pencil
-                                </caption>
+                                <span class="icon-label">Paper &amp; Pencil</span>
                             </div>
                             <div>
                                 <i class="fas fa-sticky-note fa-5x"></i>
-                                <caption>
-                                    Sticky Notes
-                                </caption>
+                                <span class="icon-label">Sticky Notes</span>
                             </div>
                         </div>
                     </div>
@@ -222,7 +215,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Competitive Analysis</h5>
+                        <h2 class="h5">Competitive Analysis</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             From taking a closer look at our main competitors, we found that many of the feature sets
@@ -241,7 +234,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>User Insights</h5>
+                        <h2 class="h5">User Insights</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             My team was able to quickly put together two primary personas that represent the different
@@ -267,7 +260,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>The Braindump</h5>
+                        <h2 class="h5">The Braindump</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             We continued the project with an initial ideation session focusing on the personas above and
@@ -311,7 +304,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Developing the Idea</h5>
+                        <h2 class="h5">Developing the Idea</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             We began the next phase of the design process by prototyping the solutions on paper. After a
@@ -326,7 +319,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Wireframes</h5>
+                        <h2 class="h5">Wireframes</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             We based the initial wireframes on the previous states of the design process. The original
@@ -364,7 +357,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Establishing Consistent Models</h5>
+                        <h2 class="h5">Establishing Consistent Models</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Due to the strict timelines that we were up against, much of our time was focused on
@@ -393,7 +386,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Visual Design</h5>
+                        <h2 class="h5">Visual Design</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             For the visual design, we aimed to improve visual hierarchy and a clear section designation.
@@ -408,7 +401,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Document everything</h5>
+                        <h2 class="h5">Document everything</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Documentation proved to be a key piece during the design handoff. With the help of
@@ -428,7 +421,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>User Feedback</h5>
+                        <h2 class="h5">User Feedback</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             With the release of the Beta, we had a Usability Test conducted hoping to either confirm or
@@ -448,7 +441,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Research Goals</h5>
+                        <h2 class="h5">Research Goals</h2>
                         <div class="block-border"></div>
                         <ul class="project-list">
                             <li>
@@ -462,7 +455,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Research Questions</h5>
+                        <h2 class="h5">Research Questions</h2>
                         <div class="block-border"></div>
                         <ul class="project-list">
                             <li>
@@ -484,7 +477,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Results</h5>
+                        <h2 class="h5">Results</h2>
                         <div class="block-border"></div>
                         <blockquote class="text-quote">
                             "<i
@@ -525,7 +518,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Iterate and Improve</h5>
+                        <h2 class="h5">Iterate and Improve</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text multi-para">
                             Although many of the features were easy to understand and use, there was still room for
@@ -542,7 +535,7 @@
 
                 <section class="container">
                     <div class="text-block paddingBottom-64">
-                        <h5>Future Steps</h5>
+                        <h2 class="h5">Future Steps</h2>
                         <div class="block-border"></div>
                         <p class="project-block-text">
                             Our areas of focus for the future would be to look at improving the navigation and contact
@@ -562,9 +555,9 @@
                         <p class="footer-contact">
                             <a href="mailto:chris@chrislockwood.me" target="_blank">chris@chrislockwood.me</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://www.linkedin.com/in/chrislockwood11/" target="_blank">LinkedIn</a>
+                            <a href="https://www.linkedin.com/in/chrislockwoodaz/" target="_blank" rel="noopener">LinkedIn</a>
                             &nbsp;&nbsp; · &nbsp;&nbsp;
-                            <a href="https://dribbble.com/chrislockwood11" target="_blank">Dribbble</a>
+                            <a href="https://dribbble.com/chrislockwood11" target="_blank" rel="noopener">Dribbble</a>
                         </p>
                         <p class="footer-copy">
                             I designed and coded this website from scratch
