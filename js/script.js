@@ -15,15 +15,23 @@ function updateHeader() {
 window.addEventListener("scroll", updateHeader, { passive: true });
 updateHeader(); // also right away, in case the page opens part-way down
 
-// Mobile menu: the hamburger opens and closes it; choosing a link closes it.
+// Mobile menu: the hamburger button opens and closes it; choosing a link
+// or pressing Escape closes it.
 function setMenuOpen(open) {
     nav.classList.toggle("open", open);
     menuButton.classList.toggle("open", open); // animates the hamburger into an X
+    menuButton.setAttribute("aria-expanded", open); // tells screen readers
     document.body.classList.toggle("menu-open", open);
 }
 menuButton.addEventListener("click", () => setMenuOpen(!nav.classList.contains("open")));
 nav.querySelectorAll("a").forEach((link) => {
     link.addEventListener("click", () => setMenuOpen(false));
+});
+document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav.classList.contains("open")) {
+        setMenuOpen(false);
+        menuButton.focus();
+    }
 });
 
 // Current year in the footer copyright.

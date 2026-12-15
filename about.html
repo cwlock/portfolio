@@ -46,6 +46,7 @@
     </head>
 
     <body>
+    <a class="skip-link" href="#main">Skip to content</a>
         <div id="allContent" class="animate-bottom">
             <header>
                 <div id="logo">
@@ -56,15 +57,15 @@
                 </div>
 
                 <nav id="nav">
-                    <div id="nav-icon2">
+                    <button id="nav-icon2" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links">
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
                         <span></span>
-                    </div>
-                    <ul>
+                    </button>
+                    <ul id="nav-links">
                         <li><a href="index.html">WORK</a></li>
                         <li><a class="active" href="about.html">ABOUT</a></li>
                         <li><a href="lockwoodChrisResume.pdf" target="_blank">RESUME</a></li>
@@ -72,7 +73,7 @@
                 </nav>
             </header>
 
-            <main>
+            <main id="main">
                 <h1 class="visually-hidden">About Chris Lockwood</h1>
                 <div id="bio" class="container">
                     <div class="bio-image">
