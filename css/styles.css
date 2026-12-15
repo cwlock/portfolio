@@ -993,11 +993,6 @@ button:active,
     color: #ff6100;
 }
 
-.icon-stack div caption {
-    color: #666;
-    display: block;
-}
-
 .compete {
     max-width: 1430px;
     margin: 0 auto;
@@ -1292,6 +1287,10 @@ button:active,
 .project-list-flush {
     list-style-type: none;
     padding: 0;
+}
+
+.project-list-spaced li + li {
+    margin-top: 18px;
 }
 
 .subheading {
