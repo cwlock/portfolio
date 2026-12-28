@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Direction A: Bold type</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap" rel="stylesheet" />
+<style>
+:root { --paper:#FFFFFF; --ink:#000000; --cobalt:#1F3FE0; --lemon:#F4F06B; --mist:#EEF0F5; --gray:#55595F; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--paper); color:var(--ink); font-family:Archivo, system-ui, sans-serif; font-size:18px; line-height:1.55; }
+a { color:inherit; }
+.wrap { max-width:1240px; margin:0 auto; padding:0 clamp(20px,4vw,48px); }
+header { display:flex; justify-content:space-between; align-items:center; padding:22px 0; }
+.name { font-weight:800; font-stretch:115%; text-decoration:none; font-size:19px; }
+nav { display:flex; gap:28px; align-items:center; }
+nav a { text-decoration:none; font-weight:500; }
+nav .cta { background:var(--ink); color:#fff; padding:10px 20px; border-radius:999px; }
+nav a:focus-visible, .btn:focus-visible { outline:3px solid var(--cobalt); outline-offset:3px; }
+.hero { padding:clamp(48px,9vw,120px) 0 56px; }
+h1 { font-stretch:125%; font-weight:900; font-size:clamp(48px,9.4vw,138px); line-height:.9; letter-spacing:-.035em; margin:0; max-width:11ch; }
+.hero-foot { display:flex; flex-wrap:wrap; gap:32px 64px; align-items:end; justify-content:space-between; margin-top:44px; }
+.lede { max-width:46ch; color:var(--gray); margin:0; font-size:20px; }
+.lede strong { color:var(--ink); font-weight:600; }
+.btns { display:flex; gap:12px; flex-wrap:wrap; }
+.btn { display:inline-block; padding:16px 26px; border-radius:999px; font-weight:700; text-decoration:none; border:2px solid var(--ink); }
+.btn.primary { background:var(--lemon); border-color:var(--lemon); color:var(--ink); }
+.band { background:var(--cobalt); color:#fff; padding:56px 0 64px; }
+.band h2 { font-stretch:110%; font-weight:800; font-size:22px; margin:0 0 24px; }
+.work { display:grid; grid-template-columns:repeat(3,1fr); gap:20px; }
+.work a { text-decoration:none; }
+.work img { width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; display:block; border-radius:6px; background:#fff; }
+.work p { margin:12px 0 0; font-weight:600; }
+.work span { display:block; font-weight:400; opacity:.8; font-size:16px; }
+.packages { padding:80px 0; display:grid; grid-template-columns:1fr 2fr; gap:48px; }
+.packages h2 { font-stretch:125%; font-weight:900; font-size:clamp(32px,4vw,52px); line-height:1; margin:0; letter-spacing:-.02em; }
+.pk { border-top:2px solid var(--ink); padding:20px 0 28px; display:grid; grid-template-columns:1fr auto; gap:6px 24px; }
+.pk h3 { margin:0; font-size:24px; font-stretch:110%; font-weight:800; }
+.pk .price { font-weight:700; }
+.pk p { grid-column:1/-1; margin:0; color:var(--gray); max-width:56ch; }
+@media (max-width:760px) {
+  nav a:not(.cta) { display:none; }
+  .work { grid-template-columns:1fr; }
+  .packages { grid-template-columns:1fr; gap:24px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="name" href="#">Chris Lockwood</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a class="cta" href="#contact">Contact</a></nav>
+  </header>
+  <section class="hero">
+    <h1>Big-tech design for small businesses.</h1>
+    <div class="hero-foot">
+      <p class="lede">I spent years designing products used by millions at <strong>Facebook, Bing and T-Mobile</strong>. Now I build websites and brands for local businesses and startups, with the same care.</p>
+      <div class="btns"><a class="btn primary" href="#services">See packages and prices</a><a class="btn" href="#work">See my work</a></div>
+    </div>
+  </section>
+</div>
+<section class="band" id="work">
+  <div class="wrap">
+    <h2>Recent work</h2>
+    <div class="work">
+      <a href="#"><img src="../../images/eventsCover-1200.webp" width="1200" height="800" alt="Facebook Events screens" /><p>Facebook Events<span>Inviting people off Facebook</span></p></a>
+      <a href="#"><img src="../../images/BingFront-1200.webp" width="1200" height="800" alt="Bing local answers" /><p>Bing<span>Local business answers</span></p></a>
+      <a href="#"><img src="../../images/BusinessHubConnectFront-1200.webp" width="1200" height="800" alt="T-Mobile business hub" /><p>T-Mobile<span>Business hub</span></p></a>
+    </div>
+  </div>
+</section>
+<div class="wrap">
+  <section class="packages" id="services">
+    <h2>Three ways to work together</h2>
+    <div>
+      <div class="pk"><h3>Website launch</h3><span class="price">From $X,XXX</span><p>A fast site that shows up on Google and in AI answers, and turns visitors into calls.</p></div>
+      <div class="pk"><h3>Brand starter</h3><span class="price">From $X,XXX</span><p>Logo, colors and type, with one recommended direction and two rounds of changes.</p></div>
+      <div class="pk"><h3>Product or UX audit</h3><span class="price">From $X,XXX</span><p>A clear list of what to fix in your app or site, ranked by impact.</p></div>
+    </div>
+  </section>
+</div>
+</body>
+</html>

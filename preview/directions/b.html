@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="noindex" />
+<title>Direction B: Sonoran</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Young+Serif&family=Figtree:wght@400;500;700&display=swap" rel="stylesheet" />
+<style>
+:root { --sky:#E4EEF2; --white:#FFFFFF; --ink:#1C2B33; --pear:#A8306A; --saguaro:#2E5E4E; --dusk:#F2A65A; --slate:#4C5D66; }
+* { box-sizing:border-box; }
+body { margin:0; background:var(--sky); color:var(--ink); font-family:Figtree, system-ui, sans-serif; font-size:18px; line-height:1.6; }
+a { color:inherit; }
+.wrap { max-width:1160px; margin:0 auto; padding:0 clamp(20px,4vw,44px); }
+header { display:flex; justify-content:space-between; align-items:center; padding:24px 0; }
+.name { font-family:"Young Serif", serif; font-size:22px; text-decoration:none; }
+nav { display:flex; gap:28px; align-items:center; }
+nav a { text-decoration:none; font-weight:500; }
+nav .cta { background:var(--pear); color:#fff; padding:10px 20px; border-radius:999px; }
+a:focus-visible { outline:3px solid var(--pear); outline-offset:3px; }
+.hero { display:grid; grid-template-columns:1.3fr 1fr; gap:clamp(32px,6vw,80px); align-items:end; padding:clamp(40px,6vw,80px) 0 0; }
+h1 { font-family:"Young Serif", serif; font-weight:400; font-size:clamp(40px,5.6vw,76px); line-height:1.05; letter-spacing:-.01em; margin:0 0 28px; }
+.lede { color:var(--slate); max-width:44ch; margin:0 0 32px; font-size:20px; }
+.btns { display:flex; gap:12px; flex-wrap:wrap; margin-bottom:clamp(40px,6vw,88px); }
+.btn { display:inline-block; padding:15px 26px; border-radius:999px; font-weight:700; text-decoration:none; border:2px solid var(--ink); }
+.btn.primary { background:var(--ink); color:#fff; }
+.arch { position:relative; aspect-ratio:4/5; border-radius:999px 999px 0 0; background:linear-gradient(180deg, var(--dusk) 0%, var(--pear) 100%); overflow:hidden; max-width:420px; width:100%; justify-self:end; }
+.arch img { position:absolute; bottom:0; left:50%; width:96%; height:auto; transform:translateX(-46%); }
+.ground { height:14px; background:var(--saguaro); }
+.packages { background:var(--white); padding:80px 0; }
+.packages h2 { font-family:"Young Serif", serif; font-weight:400; font-size:clamp(30px,3.6vw,44px); margin:0 0 40px; }
+.grid { display:grid; grid-template-columns:repeat(3,1fr); gap:40px; }
+.grid h3 { margin:0 0 6px; font-size:22px; }
+.grid .price { color:var(--saguaro); font-weight:700; margin:0 0 10px; }
+.grid p { margin:0; color:var(--slate); }
+@media (max-width:760px) {
+  nav a:not(.cta) { display:none; }
+  .hero { grid-template-columns:1fr; }
+  .arch { justify-self:center; max-width:300px; }
+  .btns { margin-bottom:8px; }
+  .grid { grid-template-columns:1fr; gap:28px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><a class="name" href="#">Chris Lockwood</a>
+    <nav aria-label="Main"><a href="#work">Work</a><a href="#services">Services</a><a href="#about">About</a><a class="cta" href="#contact">Contact</a></nav>
+  </header>
+  <section class="hero">
+    <div>
+      <h1>Websites and brands for small businesses ready to grow.</h1>
+      <p class="lede">I’m a Tempe designer who spent years on products at Facebook, Bing and T-Mobile. Now I help local shops and startups look sharp, get found on Google and in AI answers, and turn visitors into calls.</p>
+      <div class="btns"><a class="btn primary" href="#services">See packages and prices</a><a class="btn" href="#work">See my work</a></div>
+    </div>
+    <div class="arch"><img src="../../images/chris-portrait-cutout-800.webp" width="800" height="1000" alt="Chris Lockwood, product designer" /></div>
+  </section>
+</div>
+<div class="ground"></div>
+<section class="packages" id="services">
+  <div class="wrap">
+    <h2>Three ways to work together</h2>
+    <div class="grid">
+      <div><h3>Website launch</h3><p class="price">From $X,XXX</p><p>A fast site that shows up on Google and in AI answers, and turns visitors into calls.</p></div>
+      <div><h3>Brand starter</h3><p class="price">From $X,XXX</p><p>Logo, colors and type, with one recommended direction and two rounds of changes.</p></div>
+      <div><h3>Product or UX audit</h3><p class="price">From $X,XXX</p><p>A clear list of what to fix in your app or site, ranked by impact.</p></div>
+    </div>
+  </div>
+</section>
+</body>
+</html>
