@@ -70,7 +70,7 @@ a:hover { color: var(--ink); }
 
 /* Hero: the one bold moment */
 .hero { padding: clamp(48px, 8vw, 96px) 0 0; overflow: hidden; }
-.hero-grid { display: grid; grid-template-columns: 2fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
+.hero-grid { display: grid; grid-template-columns: 1.25fr 1fr; gap: clamp(32px, 5vw, 72px); align-items: center; }
 .hero h1 {
     font-size: clamp(40px, 6.2vw, 78px);
     font-weight: 800;
@@ -93,11 +93,33 @@ a:hover { color: var(--ink); }
 .btn-sun { background: var(--sun); color: var(--ink); font-size: clamp(18px, 2.4vw, 24px); padding: 18px 30px; }
 .btn-sun:hover { background: var(--white); color: var(--ink); }
 
-.hero-portrait {
-    justify-self: end;
-    width: 100%; max-width: 360px; height: auto;
-    aspect-ratio: 4 / 5; object-fit: cover;
-    border-radius: 14px;
+.hero-art { position: relative; margin: 0; aspect-ratio: 1 / 1; }
+.sun {
+    position: absolute; top: 2%; left: 50%;
+    width: 86%; aspect-ratio: 1 / 1; transform: translateX(-50%);
+    border-radius: 50%;
+    background: var(--sun);
+    overflow: hidden;
+}
+.sun img {
+    position: absolute; left: 50%; bottom: -6%;
+    width: 86%; height: auto; transform: translateX(-46%);
+}
+.ridge {
+    position: absolute; left: -6%; bottom: 0;
+    width: 112%; height: 32%;
+    overflow: visible;
+}
+.ridge path {
+    fill: none; stroke: var(--ink); stroke-width: 5;
+    stroke-linejoin: round; stroke-linecap: round;
+    vector-effect: non-scaling-stroke;
+    stroke-dasharray: 1400; stroke-dashoffset: 1400;
+    animation: draw 1.6s 0.3s cubic-bezier(.6, 0, .2, 1) forwards;
+}
+@keyframes draw { to { stroke-dashoffset: 0; } }
+@media (prefers-reduced-motion: reduce) {
+    .ridge path { animation: none; stroke-dashoffset: 0; }
 }
 
 .proof-strip {
@@ -212,7 +234,7 @@ a:hover { color: var(--ink); }
     .brand span { display: none; }
     .nav-links a { padding: 8px 10px; font-size: 15px; }
     .hero-grid { grid-template-columns: 1fr; }
-    .hero-portrait { justify-self: start; max-width: 320px; }
+    .hero-art { max-width: 280px; width: 100%; margin: 8px auto 0; }
     .lede { font-size: 18px; }
     .cases { grid-template-columns: 1fr; }
     .case-wide { display: block; }
