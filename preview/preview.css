@@ -102,10 +102,8 @@ a:hover { color: var(--ink); }
     overflow: hidden;
 }
 .sun img {
-    position: absolute; inset: 0;
-    width: 100%; height: 100%; object-fit: cover; object-position: 50% 30%;
-    mix-blend-mode: multiply;
-    filter: grayscale(1) contrast(1.05);
+    position: absolute; right: 2%; bottom: -4%;
+    width: 84%; height: auto;
 }
 .ridge {
     position: absolute; left: -6%; bottom: 0;
