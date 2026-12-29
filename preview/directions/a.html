@@ -41,10 +41,26 @@ h1 { font-stretch:125%; font-weight:900; font-size:clamp(48px,9.4vw,138px); line
 .pk h3 { margin:0; font-size:24px; font-stretch:110%; font-weight:800; }
 .pk .price { font-weight:700; }
 .pk p { grid-column:1/-1; margin:0; color:var(--gray); max-width:56ch; }
+.about { padding:24px 0 96px; display:grid; grid-template-columns:minmax(260px,5fr) 7fr; gap:clamp(32px,6vw,88px); align-items:center; }
+.portrait { margin:0; background:var(--lemon); border-radius:6px; aspect-ratio:4/5; display:flex; align-items:flex-end; justify-content:center; overflow:hidden; }
+.portrait img { width:92%; height:auto; display:block; }
+.about h2 { font-stretch:125%; font-weight:900; font-size:clamp(32px,4vw,52px); line-height:1; margin:0 0 24px; letter-spacing:-.02em; }
+.about p { margin:0 0 16px; max-width:52ch; }
+.about .facts { color:var(--gray); font-size:16px; }
+.contact { background:var(--ink); color:#fff; padding:72px 0; }
+.contact .wrap { display:flex; flex-wrap:wrap; gap:28px 40px; align-items:center; justify-content:space-between; }
+.contact .who { display:flex; gap:24px; align-items:center; }
+.contact .who img { width:96px; height:96px; border-radius:50%; object-fit:cover; object-position:50% 20%; background:var(--lemon); flex:none; }
+.contact h2 { font-stretch:125%; font-weight:900; font-size:clamp(32px,4vw,52px); line-height:1; margin:0 0 8px; letter-spacing:-.02em; }
+.contact p { margin:0; opacity:.8; }
+.contact .btn:not(.primary) { border-color:#fff; }
+.contact .btn:focus-visible { outline-color:var(--lemon); }
 @media (max-width:760px) {
   nav a:not(.cta) { display:none; }
   .work { grid-template-columns:1fr; }
   .packages { grid-template-columns:1fr; gap:24px; }
+  .about { grid-template-columns:1fr; }
+  .portrait { max-width:340px; }
 }
 </style>
 </head>
@@ -80,6 +96,23 @@ h1 { font-stretch:125%; font-weight:900; font-size:clamp(48px,9.4vw,138px); line
       <div class="pk"><h3>Product or UX audit</h3><span class="price">From $X,XXX</span><p>A clear list of what to fix in your app or site, ranked by impact.</p></div>
     </div>
   </section>
+  <section class="about" id="about">
+    <figure class="portrait"><img src="../../images/chris-portrait-cutout-800.webp" width="800" height="1000" alt="Chris Lockwood, product designer" loading="lazy" /></figure>
+    <div>
+      <h2>Hi, I'm Chris.</h2>
+      <p>I've designed products for Facebook, Microsoft and T-Mobile that millions of people use every day. I studied web design at Seattle Central College and earned my BA at the University of Washington.</p>
+      <p>Now I work with growing businesses on websites and brands that bring in customers. I'm based in Tempe, Arizona, and work with clients nearby and remotely.</p>
+    </div>
+  </section>
 </div>
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="who">
+      <img src="../../images/chris-portrait-cutout-800.webp" width="800" height="1000" alt="" loading="lazy" />
+      <div><h2>Let's talk.</h2><p>Tell me about your business. I'll reply with ideas, not a sales pitch.</p></div>
+    </div>
+    <a class="btn primary" href="mailto:chris@chrislockwood.me">Email me</a>
+  </div>
+</section>
 </body>
 </html>
